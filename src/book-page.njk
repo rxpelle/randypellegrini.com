@@ -366,6 +366,8 @@ eleventyComputed:
   </div>
 </section>
 
+{% if book.seriesPosition == 1 or book.seriesPosition == 2 %}{% set bsPlace = "book" + book.seriesPosition %}{% include "boxset-callout.njk" %}{% endif %}
+
 <section class="bp-about reveal delay-1">
   <h2>About the Book</h2>
   {% for p in book.paragraphs %}

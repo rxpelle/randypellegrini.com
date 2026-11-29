@@ -1,0 +1,18 @@
+{#- Box-set callout. Set `bsPlace` before including (books / book1 / book2 / reading-order);
+    it becomes the utm_campaign so GA4 shows which surface sold the box set. -#}
+{%- set bs = boxSets[0] -%}
+<aside class="boxset-callout reveal" aria-labelledby="boxset-{{ bsPlace }}-heading">
+  <a class="boxset-cover" href="/go/{{ bs.slug }}/?utm_source=site&utm_medium=boxset&utm_campaign=boxset-{{ bsPlace }}-cover" aria-label="{{ bs.title }} on Amazon">
+    <img src="{{ bs.cover }}" alt="{{ bs.title }}: Books 1 and 2 box set cover" width="{{ bs.coverW }}" height="{{ bs.coverH }}" loading="lazy" />
+  </a>
+  <div class="boxset-body">
+    <p class="eyebrow">New &middot; Books 1&ndash;2 in one ebook</p>
+    <h2 id="boxset-{{ bsPlace }}-heading">{{ bs.title }}</h2>
+    <p class="boxset-tagline">{{ bs.tagline }}</p>
+    <p>{{ bs.blurb | safe }}</p>
+    <div class="boxset-actions">
+      <a class="button" href="/go/{{ bs.slug }}/?utm_source=site&utm_medium=boxset&utm_campaign=boxset-{{ bsPlace }}">Get the box set on Amazon &rarr;</a>
+    </div>
+    <p class="boxset-note">Free to read with Kindle Unlimited. Already read both? It has no new chapters, so go on to <a class="inline-link" href="/the-first-key/">Book 3, The First Key</a>.</p>
+  </div>
+</aside>
