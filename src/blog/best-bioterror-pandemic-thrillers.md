@@ -11,8 +11,8 @@ permalink: /blog/best-bioterror-pandemic-thrillers/
 excerpt: "A pandemic thriller works because the villain is invisible and the clock is real. These are the ten novels about engineered viruses, lab leaks and outbreaks that do it best."
 prevPost: "/blog/best-fall-of-rome-novels/"
 prevTitle: "The 10 Best Novels About the Fall of Rome"
-nextPost: null
-nextTitle: null
+nextPost: "/blog/best-ancient-egypt-novels/"
+nextTitle: "The 10 Best Novels Set in Ancient Egypt"
 ctaText: '<em>The Genesis Protocol</em> is my bioterror thriller: a geneticist, an engineered bioweapon hidden inside a respected corporation, and forty-three seconds to get out of the building with the proof. The genetics is as real as I could make it. <a href="/the-genesis-protocol/chapter-1/">Read the first chapter free</a>.'
 ---
 
