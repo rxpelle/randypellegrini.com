@@ -1,0 +1,101 @@
+id,query,group,genre,source
+q001,books like dan brown,core,dan-brown,gsc
+q002,authors like dan brown,core,dan-brown,gsc
+q003,books similar to da vinci code,core,dan-brown,gsc
+q004,books to read if you like dan brown,core,dan-brown,gsc
+q005,recommend a thriller like Dan Brown but set in the Middle Ages,core,dan-brown,written
+q006,books like the name of the rose,core,eco,gsc
+q007,mystery intrigue like name of the rose,core,eco,bing
+q008,what should I read after The Name of the Rose,core,eco,written
+q009,books like foucault's pendulum,core,eco,written
+q010,books like pillars of the earth,core,pillars,gsc
+q011,books similar to ken follett pillars of the earth,core,pillars,gsc
+q012,what book comes after pillars of the earth,core,pillars,bing
+q013,best books to read if you liked the pillars of the earth,core,pillars,bing
+q014,books like the historian,core,historian,gsc
+q015,books similar to the historian by elizabeth kostova,core,historian,gsc
+q016,other good books like the historian,core,historian,bing
+q017,best novels about the crusades,core,crusades,gsc
+q018,historical fiction crusades,core,crusades,gsc
+q019,books that take place during the crusades,core,crusades,bing
+q020,best thriller books about the crusades modern setting,core,crusades,bing
+q021,books set during the third crusade,core,crusades,bing
+q022,novels set during the crusades,core,crusades,gsc
+q023,recommend a good crusader novel for someone new to the period,core,crusades,written
+q024,knights templar books fiction,core,templars,gsc
+q025,best fiction books about the knights templar,core,templars,gsc
+q026,best templar fiction books 2026,core,templars,bing
+q027,knights templar novels,core,templars,gsc
+q028,fiction books about the black plague,core,plague,gsc
+q029,best books on the black death,core,plague,gsc
+q030,novels about the plague,core,plague,gsc
+q031,historical fiction plague,core,plague,gsc
+q032,book about the bubonic plague,core,plague,written
+q033,black death historical fiction,core,plague,bing
+q034,novel about the black death in england,core,plague,bing
+q035,books set during the plague,core,plague,gsc
+q036,what is the best book about the black plague,core,plague,bing
+q037,medieval murder mystery books,core,medieval-mystery,gsc
+q038,medieval mystery novels,core,medieval-mystery,bing
+q039,medieval thriller novels,core,medieval-mystery,bing
+q040,mystery novels taking place in the middle ages,core,medieval-mystery,bing
+q041,best historical mystery series,core,medieval-mystery,written
+q042,recommend a historical mystery with a monk detective,core,medieval-mystery,written
+q043,best conspiracy novels,core,conspiracy,gsc
+q044,conspiracy fiction,core,conspiracy,gsc
+q045,historical conspiracy novels,core,conspiracy,bing
+q046,underrated historical conspiracy thriller novels,core,conspiracy,bing
+q047,best books about secret societies,core,conspiracy,gsc
+q048,plague or virus thriller books,core,pandemic-thriller,bing
+q049,best pandemic thriller novels,core,pandemic-thriller,written
+q050,bioterrorism thriller novels,core,pandemic-thriller,written
+q051,books about engineered viruses and outbreaks,core,pandemic-thriller,written
+q052,medical thrillers about a deadly outbreak,core,pandemic-thriller,written
+q053,best novels set in ancient egypt,core,egypt,gsc
+q054,recommend a historical fiction book set in ancient Egypt,core,egypt,written
+q055,best egyptian literary novels,core,egypt,bing
+q056,best historical thriller novels,core,historical-thriller,written
+q057,10 best historical novels,core,historical-thriller,gsc
+q058,historical fiction with a conspiracy and ancient secrets,core,historical-thriller,written
+q059,recommend a historical thriller that mixes religion with a modern mystery,core,historical-thriller,written
+q060,best books on the fall of rome,core,historical-thriller,gsc
+q061,best thriller novels of all time,control,thriller,written
+q062,books like gone girl,control,thriller,written
+q063,recommend a fast-paced thriller I can't put down,control,thriller,written
+q064,books like jack reacher,control,thriller,written
+q065,best psychological thrillers,control,thriller,written
+q066,what should I read after The Girl with the Dragon Tattoo,control,thriller,written
+q067,best fantasy series for adults,control,fantasy,written
+q068,books like the name of the wind,control,fantasy,written
+q069,what should I read after Lord of the Rings,control,fantasy,written
+q070,recommend a fantasy book with a strong female lead,control,fantasy,written
+q071,books like game of thrones,control,fantasy,written
+q072,best epic fantasy novels,control,fantasy,written
+q073,best romance novels,control,romance,written
+q074,books like outlander,control,romance,written
+q075,recommend a cozy romance book,control,romance,written
+q076,best enemies to lovers books,control,romance,written
+q077,books like the notebook,control,romance,written
+q078,best literary fiction of the last decade,control,literary,written
+q079,books like the red tent,control,literary,gsc
+q080,books like the book of longings,control,literary,gsc
+q081,what should I read after Normal People,control,literary,written
+q082,best books for book club discussion,control,literary,gsc
+q083,best science fiction novels,control,scifi,written
+q084,books like the martian,control,scifi,written
+q085,what should I read after Dune,control,scifi,written
+q086,recommend a hard sci-fi book,control,scifi,written
+q087,best dystopian novels,control,scifi,written
+q088,books like project hail mary,control,scifi,written
+q089,best mystery novels,control,mystery,written
+q090,books like the thursday murder club,control,mystery,written
+q091,recommend a cozy mystery series,control,mystery,written
+q092,what should I read after Agatha Christie,control,mystery,written
+q093,best detective novels,control,mystery,written
+q094,books like the rose code,control,mystery,gsc
+q095,best history books for beginners,control,nonfiction-history,written
+q096,best books about world war 2,control,nonfiction-history,written
+q097,best books about the american revolution,control,nonfiction-history,written
+q098,best books on the history of the silk road,control,nonfiction-history,written
+q099,best biographies of historical figures,control,nonfiction-history,written
+q100,best popular science books,control,nonfiction-history,written

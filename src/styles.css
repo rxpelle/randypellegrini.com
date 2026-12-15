@@ -3033,3 +3033,9 @@ textarea:focus-visible {
     margin: 0 auto;
   }
 }
+
+/* Data tables and charts inside posts */
+.article-body table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.95rem; display: block; overflow-x: auto; }
+.article-body th, .article-body td { padding: 0.5rem 0.75rem; border-bottom: 1px solid rgba(0,0,0,0.12); text-align: left; }
+.article-body th { font-weight: 600; }
+.article-body img { max-width: 100%; height: auto; display: block; margin: 1.5rem auto; }

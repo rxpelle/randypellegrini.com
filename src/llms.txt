@@ -40,6 +40,10 @@ Book 8, *Held* (the series finale, 2050), is in revision.
 - [The 10 best bioterror and pandemic thrillers](https://randypellegrini.com/blog/best-bioterror-pandemic-thrillers/)
 - [The 10 best novels set in ancient Egypt](https://randypellegrini.com/blog/best-ancient-egypt-novels/)
 
+## Original research
+
+- [What AI recommends when readers ask for a book](https://randypellegrini.com/blog/ai-book-recommendations-study/): 100 reader questions put to ChatGPT, Gemini, Perplexity and Claude three times each (1,200 answers, December 2026), with the full data to download
+
 ## Coffee cup reading (tasseography)
 
 - [Free AI coffee cup reading](https://randypellegrini.com/read-your-grounds/): upload a photo of your cup for a reading of the symbols in the grounds

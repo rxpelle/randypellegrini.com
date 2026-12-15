@@ -11,8 +11,8 @@ permalink: /blog/best-ancient-egypt-novels/
 excerpt: "Ancient Egypt lasted three thousand years, and novelists keep going back for the same reason: it is the one ancient world where we can read the people's own words. These are the ten novels set there that readers keep recommending."
 prevPost: "/blog/best-bioterror-pandemic-thrillers/"
 prevTitle: "The 10 Best Bioterror and Pandemic Thrillers"
-nextPost: null
-nextTitle: null
+nextPost: "/blog/ai-book-recommendations-study/"
+nextTitle: "I Asked 4 AI Engines for Book Recommendations 1,200 Times"
 ctaText: '<em>The First Key</em> is my Bronze Age novel: a royal physician in Pi-Ramesses, a dying pharaoh&rsquo;s last request, and seven bronze keys made to carry what one woman knows through the collapse of her world. It opens in Egypt and follows what Nefertari started for centuries after.'
 ---
 
