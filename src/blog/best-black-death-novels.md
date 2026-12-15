@@ -1,10 +1,11 @@
 ---
 date: 2026-08-19
-heading: "The 10 Best Black Death and Plague Novels, Ranked"
-updated: 2026-11-20
+heading: "The 10 Best Black Death and Black Plague Novels, Ranked"
+updated: 2026-12-15
 title: "The 10 Best Black Death Novels, Ranked (2026)"
-description: "The 10 best Black Death novels, ranked: Year of Wonders, Doomsday Book, Company of Liars, World Without End and six more. Which to read first, and which one plague historians still argue about."
-ogTitle: "The 10 Best Black Death Novels, Ranked (2026)"
+fullTitle: "Best Black Plague Books: 10 Black Death Novels, Ranked (2026)"
+description: "The best fiction books about the black plague, ranked: Year of Wonders, Doomsday Book, World Without End and seven more Black Death and bubonic plague novels."
+ogTitle: "Best Black Plague Books: 10 Black Death Novels, Ranked (2026)"
 ogDescription: "The 10 best Black Death novels, ranked: Year of Wonders, Doomsday Book, Company of Liars, World Without End and six more. Which to read first."
 number: 48
 bookTag: "Book 1: The Aethelred Cipher"
@@ -28,6 +29,8 @@ These are the ten that readers of plague fiction come back to most, the ones tha
 </div>
 
 *Full disclosure: one of these ten is mine. [The Aethelred Cipher](/go/aethelred-cipher/?utm_source=blog&utm_medium=listicle&utm_campaign=blackdeath-intro) is set in Mainz in 1347, the year the plague arrives, and it's free to read on Kindle Unlimited. It's at #5. The other nine are here because they earned it.*
+
+<p><em>Looking for history rather than fiction? Start with John Kelly's</em> The Great Mortality<em>, Barbara Tuchman's</em> A Distant Mirror <em>or Philip Ziegler's</em> The Black Death<em>. This list is novels.</em></p>
 
 ## 1. Year of Wonders by Geraldine Brooks (2001)
 
@@ -123,6 +126,10 @@ That last part is where my series lives.
 
 Geraldine Brooks's Year of Wonders is the best-loved plague novel, though it is set in the 1666 outbreak in Eyam, England. Of the novels set during the Black Death itself (1347–1351), Connie Willis's Doomsday Book is the most powerful: a time-traveling historian lands in 1348 and can save no one.
 
+**Is the black plague the same as the Black Death?**
+
+Yes. "Black plague" is the everyday name for the bubonic plague, and the Black Death is its worst outbreak: the pandemic that swept Europe from 1347 to 1351. Most of the novels on this list are set during that outbreak; Year of Wonders and A Journal of the Plague Year are set in later outbreaks of the same disease.
+
 **Is Year of Wonders about the Black Death?**
 
 Not strictly. Year of Wonders is set during the 1666 plague in the English village of Eyam, about three centuries after the Black Death. It is the same disease, bubonic plague, and the novel is the best fictional portrait of a community choosing quarantine.
@@ -146,6 +153,14 @@ Yes. Company of Liars by Karen Maitland is a slow-burning horror mystery about n
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Geraldine Brooks's Year of Wonders is the best-loved plague novel, though it is set in the 1666 outbreak in Eyam, England. Of the novels set during the Black Death itself (1347–1351), Connie Willis's Doomsday Book is the most powerful: a time-traveling historian lands in 1348 and can save no one."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the black plague the same as the Black Death?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. \"Black plague\" is the everyday name for the bubonic plague, and the Black Death is its worst outbreak: the pandemic that swept Europe from 1347 to 1351. Most of the novels on this list are set during that outbreak; Year of Wonders and A Journal of the Plague Year are set in later outbreaks of the same disease."
       }
     },
     {
