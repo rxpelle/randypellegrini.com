@@ -45,7 +45,7 @@ Mine. And my Templar is a mason, not a knight.
 
 Brother Guilhem of Carcassonne builds for the Order in the Holy Land. He can lay a hand on worked stone or metal and know the maker, the year, the flaw waiting inside it. Across the lines of the [Second Crusade's siege of Damascus](/blog/siege-of-damascus-1148/) he meets Eschiva bint Yehiel, a Jewish engineer who keeps the city's hidden water and can do the same impossible thing. What follows is a love carried for twenty years in letters and coded seals, while the Order that shelters Guilhem moves to turn an ancient inheritance into a registry of bloodlines it can own. It runs from 1140 to the [fall of Jerusalem in 1187](/blog/hattin-1187-the-year-jerusalem-fell/).
 
-I wrote it because the Templars built as much as they fought, and nobody writes the builders. It's Book 6 of The Architecture of Survival and it stands entirely on its own.
+I wrote it because the Templars built as much as they fought, and nobody writes the builders. *The Split Pomegranate* is Book 6 of my series The Architecture of Survival, and it stands entirely on its own.
 
 <div class="entry-book-cta">
   <a href="https://www.amazon.com/dp/B0HDK6SGM3" target="_blank" rel="noopener noreferrer" aria-label="The Split Pomegranate on Amazon"><img src="/assets/book6-cover.webp" alt="The Split Pomegranate cover" loading="lazy" style="width:72px;height:auto" /></a>

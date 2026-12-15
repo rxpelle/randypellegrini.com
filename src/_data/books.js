@@ -12,10 +12,19 @@
 // plague_novel/<book>/reviews/amazon_customer_reviews_<date>.md.
 // rating{}: live Amazon figures — refresh with bsr-snapshot/run.sh, last set 2026-11-02 from the live product pages.
 
+// oneLine: the canonical one-sentence description of each book (title, year, author,
+// genre, place, dates, lead character, series position). Plain text, no HTML. It is shown
+// on the book page, emitted as the Book schema description, and repeated in llms.txt so
+// search engines and AI assistants find the same facts everywhere. Added 2026-12-15 after
+// the AI recommendation study caught an engine inventing a setting for Book 1.
+// If a fact changes, change it here AND in src/llms.txt ("Book facts").
+
 module.exports = function () {
   const books = [
     {
       slug: "aethelred-cipher",
+      oneLine:
+        "The Aethelred Cipher (2026) by Randy Pellegrini is a historical thriller set in Mainz, Germany, from 1347 to 1350, as the Black Death arrives: a young scribe, Thomas of Eltville, is handed an iron key by a dying monk and hunted by a secret order. It is Book 1 of The Architecture of Survival and stands alone.",
       sampleUrl: "/the-aethelred-cipher/chapter-1/",
       title: "The Aethelred Cipher",
       seriesPosition: 1,
@@ -47,6 +56,8 @@ module.exports = function () {
     },
     {
       slug: "genesis-protocol",
+      oneLine:
+        "The Genesis Protocol (2026) by Randy Pellegrini is a bioterror thriller set from 2019 to 2025: geneticist Dr. Sarah Chen escapes a genetics company with proof that a pandemic was engineered. It is Book 2 of The Architecture of Survival and stands alone.",
       sampleUrl: "/the-genesis-protocol/chapter-1/",
       title: "The Genesis Protocol",
       seriesPosition: 2,
@@ -78,6 +89,8 @@ module.exports = function () {
     },
     {
       slug: "first-key",
+      oneLine:
+        "The First Key (2026) by Randy Pellegrini is a historical novel that begins in Bronze Age Egypt in 1177 BCE and ends in Athens in 335 BCE: royal physician Nefertari makes seven bronze keys to carry knowledge through the Bronze Age collapse, and thirteen generations of women carry it on. It is Book 3 of The Architecture of Survival and stands alone.",
       title: "The First Key",
       seriesPosition: 3,
       amazonUrl: "https://www.amazon.com/dp/B0GSWLM1WV",
@@ -108,6 +121,8 @@ module.exports = function () {
     },
     {
       slug: "love-remembers",
+      oneLine:
+        "Love Remembers in Silence (2026) by Randy Pellegrini is a literary historical novel set in Roman Judea from 26 to 42 CE, told through Mary of Magdala, a merchant and teacher, and the gospel she writes. It is Book 4 of The Architecture of Survival and stands alone.",
       title: "Love Remembers in Silence",
       seriesPosition: 4,
       amazonUrl: "https://www.amazon.com/dp/B0GX2TG21Y",
@@ -134,6 +149,8 @@ module.exports = function () {
     },
     {
       slug: "what-augustine-hid",
+      oneLine:
+        "What Augustine Hid (2026) by Randy Pellegrini is a historical thriller set in Hippo Regius, North Africa, from 387 to 430 CE: Bishop Augustine receives a papyrus that predicted the fall of earlier civilizations and must decide what to hide before the Vandals arrive. It is Book 5 of The Architecture of Survival and stands alone.",
       title: "What Augustine Hid",
       seriesPosition: 5,
       amazonUrl: "https://www.amazon.com/dp/B0H34DZVXS",
@@ -163,6 +180,8 @@ module.exports = function () {
     },
     {
       slug: "split-pomegranate",
+      oneLine:
+        "The Split Pomegranate (2026) by Randy Pellegrini is a historical novel set in Damascus, Jerusalem and the Languedoc from 1140 to 1187: Eschiva bint Yehiel, a Jewish engineer, and Guilhem of Carcassonne, a Templar mason, carry a love for twenty years in letters and coded seals. It is Book 6 of The Architecture of Survival and stands alone.",
       title: "The Split Pomegranate",
       seriesPosition: 6,
       amazonUrl: "https://www.amazon.com/dp/B0HDK6SGM3",
@@ -214,6 +233,8 @@ module.exports = function () {
     },
     {
       slug: "nobody-lied-to-her",
+      oneLine:
+        "Nobody Lied to Her (forthcoming) by Randy Pellegrini is a historical novel set in Berlin and America from 1927 to 1955: a Berlin physician finds American names in the footnotes of the Nazi sterilization law and spends twenty-two years proving what they mean. It is Book 7 of The Architecture of Survival and stands alone.",
       title: "Nobody Lied to Her",
       seriesPosition: 7,
       amazonUrl: null, // set on launch day when the ASIN exists

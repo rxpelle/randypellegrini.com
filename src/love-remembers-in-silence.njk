@@ -226,6 +226,9 @@ permalink: /love-remembers-in-silence/
   <div style="margin-top: 32px;">
     <a class="button" href="{{ site.amazonBook4Url }}" target="_blank" rel="noopener noreferrer" data-track="amazon_click" data-book="book4">Read on Amazon &rarr;</a>
   </div>
+  {% for b in books %}{% if b.slug == "love-remembers" %}
+  <p style="margin:28px auto 0;max-width:620px;font-size:0.98rem;line-height:1.7;color:var(--ink-soft);"><strong>In one sentence:</strong> {{ b.oneLine }}</p>
+  {% endif %}{% endfor %}
 </section>
 
 <section class="np-excerpt reveal delay-1">
