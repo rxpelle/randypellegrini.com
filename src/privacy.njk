@@ -1,0 +1,45 @@
+---
+fullTitle: "Privacy | Randy Pellegrini"
+description: "What randypellegrini.com collects, why, and how long it keeps it: analytics, the reader list, the contact form and the coffee cup reader."
+permalink: /privacy/
+---
+{% extends "base.njk" %}
+
+{% block content %}
+<section class="section article-body" style="max-width: 720px; margin: 0 auto; padding: 48px 0;">
+  <h1 style="font-family: 'Fraunces', serif;">Privacy</h1>
+  <p><em>Last updated: December 15, 2026</em></p>
+
+  <p>This is a one-person author site. It collects as little as it can. Here is everything it does with information about you.</p>
+
+  <h2>Analytics</h2>
+  <p>The site uses Google Analytics to count visits, pages viewed, where visitors came from, and clicks on links such as the Amazon buttons. Google Analytics sets cookies, and Google handles that data under <a href="https://policies.google.com/privacy" rel="noopener">its own privacy policy</a>. I see totals, not who you are.</p>
+  <p>To send you to the right Amazon store for your country, your browser asks a Cloudflare service which country you are in. The answer stays in your browser for that visit.</p>
+
+  <h2>Reader list and signup forms</h2>
+  <p>If you join the reader list, your email address and first name (if you give it) are stored in a private Google Sheet. They are used only to send the newsletter and welcome emails. Every email has an unsubscribe link.</p>
+
+  <h2>Contact form</h2>
+  <p>Messages from the contact form arrive in my email inbox. I use your address only to reply.</p>
+
+  <h2>Read Your Grounds (the coffee cup reader)</h2>
+  <ul>
+    <li>Your photo is sent to Anthropic's Claude AI to write the reading. The site does not keep the photo.</li>
+    <li>The reading, with your first name and email if you give them, is stored for 30 days so its share link works.</li>
+    <li>If you give your email, it is kept for up to a year and added to the coffee-reading email list, which you can leave from any email.</li>
+    <li>To limit abuse, your IP address is used to count readings (three a day). That count is deleted after 24 hours.</li>
+  </ul>
+
+  <h2>Search tools</h2>
+  <p>I use Google Search Console and Bing Webmaster Tools to see, in total, which searches bring people to this site. A private tool of mine reads this site's Search Console reports. It does not see any visitor's personal information.</p>
+
+  <h2>Links to Amazon and other sites</h2>
+  <p>Book buttons go to Amazon. What happens there is covered by Amazon's privacy policy, not this one.</p>
+
+  <h2>What I don't do</h2>
+  <p>I don't sell or share your information, and the site runs no ads.</p>
+
+  <h2>Questions or removal</h2>
+  <p>Use the <a href="/#contact">contact form</a> to ask what I hold about you or to have it deleted, and I will do it.</p>
+</section>
+{% endblock %}
