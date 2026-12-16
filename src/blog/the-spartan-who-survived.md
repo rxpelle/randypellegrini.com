@@ -14,7 +14,7 @@ prevPost: "/blog/the-oracle-was-getting-high/"
 prevTitle: "Was the Oracle of Delphi High?"
 nextPost: "/blog/the-plague-that-saved-jerusalem/"
 nextTitle: "The Plague That Saved Jerusalem"
-ctaText: '<em>The First Key</em> explores what it costs to be the one who survives — across 842 years and one bloodline. <a href="https://www.amazon.com/dp/B0GSWLM1WV">Available now on Amazon</a>.'
+ctaText: '<em>The First Key</em> explores what it costs to be the one who survives — across 866 years and one bloodline. <a href="https://www.amazon.com/dp/B0GSWLM1WV">Available now on Amazon</a>.'
 ctaButtonUrl: "https://www.amazon.com/dp/B0GSWLM1WV"
 ctaButtonText: "Read The First Key"
 ---

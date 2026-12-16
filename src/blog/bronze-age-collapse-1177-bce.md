@@ -86,7 +86,7 @@ The Iron Age that followed was, in important ways, less prosperous, less interco
 
 ## Why This Matters for the Novel
 
-*The First Key* opens in Egypt in the years before 1177 BCE, in the court of Ramesses III. The protagonist, Nefertari, is a physician with access to the highest political circles of the New Kingdom. She is in a position to see — and does see — the warning signs that everyone else is treating as isolated bad news. The grain shortages in the Levant. The diplomatic distress signals from Cyprus and Ugarit. The refugee movements down the coastal road. The increasing Egyptian military commitments to defend trade routes that were no longer paying their costs.
+*The First Key* opens in Egypt in 1189 BCE, twelve years before the collapse peaks, in the court of Pharaoh Tausret. The protagonist, Nefertari, is a physician with access to the highest political circles of the New Kingdom. She is in a position to see — and does see — the warning signs that everyone else is treating as isolated bad news. The grain shortages in the Levant. The diplomatic distress signals from Cyprus and Ugarit. The refugee movements down the coastal road. The increasing Egyptian military commitments to defend trade routes that were no longer paying their costs.
 
 She does the thing the Late Bronze Age kingdoms did not do: she recognizes that what is happening is not a series of unrelated crises but a single system entering cascade. And she does what most people in a position to see such a thing have not done across history — she acts on the recognition early enough to build something that might outlast the collapse.
 

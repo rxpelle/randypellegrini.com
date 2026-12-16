@@ -90,7 +90,7 @@ module.exports = function () {
     {
       slug: "first-key",
       oneLine:
-        "The First Key (2026) by Randy Pellegrini is a historical novel that begins in Bronze Age Egypt in 1177 BCE and ends in Athens in 335 BCE: royal physician Nefertari makes seven bronze keys to carry knowledge through the Bronze Age collapse, and thirteen generations of women carry it on. It is Book 3 of The Architecture of Survival and stands alone.",
+        "The First Key (2026) by Randy Pellegrini is a historical novel that opens in Pi-Ramesses, Egypt, in 1189 BCE, twelve years before the Bronze Age collapse of 1177 BCE, and ends in Athens in 323 BCE: royal physician Nefertari makes seven bronze keys to carry knowledge through the collapse, and generations of carriers keep it alive for more than eight centuries. It is Book 3 of The Architecture of Survival and stands alone.",
       title: "The First Key",
       seriesPosition: 3,
       amazonUrl: "https://www.amazon.com/dp/B0GSWLM1WV",
@@ -105,7 +105,7 @@ module.exports = function () {
       metaDescription:
         "1177 BCE. As the Bronze Age collapses, royal physician Nefertari hides the cure for civilizational collapse in her people's blood. Book 3 of The Architecture of Survival.",
       facts: [
-        { label: "Setting", value: "Egypt to Athens, 1177&ndash;335 BCE" },
+        { label: "Setting", value: "Egypt to Athens, 1189&ndash;323 BCE" },
         { label: "Generation", value: "0&ndash;42 of 112" },
         { label: "Length", value: "~65,000 words" },
         { label: "Status", value: "Available now" },

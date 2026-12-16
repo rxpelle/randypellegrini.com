@@ -50,7 +50,7 @@ The series is designed like a cathedral. Each book is a pillar&mdash;self-suppor
 
 The organizing principle is systems thinking. Each book introduces one new concept from systems dynamics:
 
-- **Book 3: The First Key** (Bronze Age to Classical Greece, 1200&ndash;335 BCE): Feedback loops and interconnection
+- **Book 3: The First Key** (Bronze Age to Classical Greece, 1189&ndash;323 BCE): Feedback loops and interconnection
 - **Book 4: Love Remembers in Silence** (Roman Judea, 26&ndash;70 CE): Distributed vs. centralized systems
 - **Book 5: What Augustine Hid** (Late-antique North Africa, 387&ndash;430 CE): Institutional co-option
 - **Book 6: The Split Pomegranate** (Damascus, Jerusalem &amp; Languedoc, 1140&ndash;1187 CE): Network topology
@@ -63,7 +63,7 @@ A reader who follows the series from beginning to end will learn systems thinkin
 
 ## Why Not Chronological?
 
-The books aren't numbered in chronological order. Book 1 is set in 1347. Book 2 in 2018. Book 3 goes back to 1177 BCE. This was deliberate.
+The books aren't numbered in chronological order. Book 1 is set in 1347. Book 2 in 2018. Book 3 goes back to 1189 BCE. This was deliberate.
 
 *The Aethelred Cipher* (Book 1) is the entry point because it's the most accessible—a medieval thriller with a clear protagonist, urgent stakes, and a mystery that unfolds through discovery. Readers enter the series through Thomas's eyes, learning about the Order and the cipher system alongside him.
 

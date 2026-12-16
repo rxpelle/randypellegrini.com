@@ -14,7 +14,7 @@ prevPost: "/blog/how-the-black-death-spread/"
 prevTitle: "How Did the Black Death Spread?"
 nextPost: "/blog/blood-memory-science-meets-fiction/"
 nextTitle: "Blood Memory: Science Meets Fiction"
-ctaText: '<em>The First Key</em> opens in 1177 BCE, as every civilization in the eastern Mediterranean fails at once. Nefertari, a royal physician and scribe, realizes the collapse isn''t random — it''s a cascade with a pattern — and spends her life encoding that pattern so the next civilization gets a warning. Three thousand years of the series flow from her decision.'
+ctaText: '<em>The First Key</em> opens in 1189 BCE, as the civilizations of the eastern Mediterranean begin to fail one after another. Nefertari, a royal physician and scribe, realizes the collapse isn''t random — it''s a cascade with a pattern — and spends her life encoding that pattern so the next civilization gets a warning. Three thousand years of the series flow from her decision.'
 ---
 
 In 1177 BCE, every major civilization in the Eastern Mediterranean collapsed simultaneously.

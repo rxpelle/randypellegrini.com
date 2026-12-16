@@ -14,7 +14,7 @@ prevPost: "/blog/the-city-that-vanished/"
 prevTitle: "The Ancient Megacity That Vanished"
 nextPost: "/blog/the-spartan-who-survived/"
 nextTitle: "Aristodemos: The Spartan Who Survived Thermopylae"
-ctaText: '<em>The First Key</em> follows the women who built the defensive network across 842 years — from Bronze Age Egypt through the oracle networks of ancient Greece. <a href="https://www.amazon.com/dp/B0GSWLM1WV">Read on Amazon</a>.'
+ctaText: '<em>The First Key</em> follows the women who built the defensive network across 866 years — from Bronze Age Egypt through the oracle networks of ancient Greece. <a href="https://www.amazon.com/dp/B0GSWLM1WV">Read on Amazon</a>.'
 ctaButtonUrl: "https://www.amazon.com/dp/B0GSWLM1WV"
 ctaButtonText: "Read The First Key"
 ---

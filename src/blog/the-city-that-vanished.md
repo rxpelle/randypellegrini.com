@@ -64,7 +64,7 @@ It's the oldest lesson in systems thinking: centralized systems are efficient un
 
 In the novel, this contrast becomes the central question: when the world is ending, do you centralize control to manage the crisis, or do you scatter the important things as widely as possible and hope the network holds?
 
-Nefertari chooses to scatter. That decision creates everything that follows — across 842 years of the novel, and across 3,200 years of the series.
+Nefertari chooses to scatter. That decision creates everything that follows — across 866 years of the novel, and across 3,200 years of the series.
 
 ## The Collapse Nobody Remembers
 

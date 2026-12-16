@@ -49,7 +49,7 @@ module.exports = [
     book: {
       title: "The First Key",
       go: "first-key",
-      text: "In Bronze Age Egypt the eye stood for protection and for clear sight, and my third novel begins there, in 1177 BCE. Cities are burning across the Mediterranean and the trade routes are failing. Nefertari, a royal physician and scribe, sees what no one else will: the collapse isn't random, and it will happen again. The book is about what she decides to preserve for the people who come after.",
+      text: "In Bronze Age Egypt the eye stood for protection and for clear sight, and my third novel begins there, in 1189 BCE. Cities are burning across the Mediterranean and the trade routes are failing. Nefertari, a royal physician and scribe, sees what no one else will: the collapse isn't random, and it will happen again. The book is about what she decides to preserve for the people who come after.",
     },
     related: ["key", "snake", "book"],
   },

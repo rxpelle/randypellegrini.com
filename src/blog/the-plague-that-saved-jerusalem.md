@@ -11,7 +11,7 @@ permalink: /blog/the-plague-that-saved-jerusalem/
 excerpt: "200,000 Assyrian soldiers died in their tents outside Jerusalem. The Bible says divine intervention. The evidence says contaminated water."
 prevPost: "/blog/the-spartan-who-survived/"
 prevTitle: "Aristodemos: The Spartan Who Survived Thermopylae"
-ctaText: '<em>The First Key</em> follows one bloodline across 842 years — from Bronze Age Egypt through the siege of Jerusalem and beyond. <a href="https://www.amazon.com/dp/B0GSWLM1WV">Read on Amazon</a>.'
+ctaText: '<em>The First Key</em> follows one bloodline across 866 years — from Bronze Age Egypt through the siege of Jerusalem and beyond. <a href="https://www.amazon.com/dp/B0GSWLM1WV">Read on Amazon</a>.'
 ctaButtonUrl: "https://www.amazon.com/dp/B0GSWLM1WV"
 ctaButtonText: "Read The First Key"
 nextPost: "/blog/i-built-a-free-review-mining-tool/"
