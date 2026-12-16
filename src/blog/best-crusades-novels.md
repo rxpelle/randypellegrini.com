@@ -1,5 +1,6 @@
 ---
 date: 2026-08-23
+updated: 2026-12-15
 title: "The 10 Best Novels Set During the Crusades"
 description: "Templars, Saladin, the fall of Jerusalem — the 10 best Crusades novels ever written, from Sharon Kay Penman's masterpiece to the classics nobody reads anymore."
 ogTitle: "The 10 Best Novels Set During the Crusades"
@@ -18,6 +19,10 @@ ctaText: '<em>The Split Pomegranate</em> is my Crusades novel: a Jewish engineer
 The Crusades gave fiction its most morally loaded battlefield: two civilizations, three religions, and a narrow strip of coast that everyone involved called holy. Two centuries of war produced sieges, betrayals, impossible alliances, and at least one leper king — and yet the era is weirdly underwritten compared to, say, the Tudors, who mostly just executed each other.
 
 I spent three years in this period writing Book 6 of my series. These are the ten novels about it that readers recommend most.
+
+<div class="quick-answer">
+  <p><strong>Short answer:</strong> the best novels set during the Crusades are <em>The Land Beyond the Sea</em> by Sharon Kay Penman, <em>Jerusalem</em> by Cecelia Holland, <em>The Book of Saladin</em> by Tariq Ali and <em>Count Bohemond</em> by Alfred Duggan. If you read only one, start with <em>The Land Beyond the Sea</em>. The newest on the list is my own <em>The Split Pomegranate</em> (2026), about a Jewish engineer in Damascus and a Templar mason during the Second Crusade.</p>
+</div>
 
 *One of these is mine: [The Split Pomegranate](/go/split-pomegranate/?utm_source=blog&utm_medium=listicle&utm_campaign=crusades-intro), a Jewish engineer and a Templar mason in Damascus during the Second Crusade. It stands alone and it's on Kindle Unlimited. The other nine are the novels readers of the period recommend most.*
 

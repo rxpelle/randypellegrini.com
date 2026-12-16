@@ -1,5 +1,6 @@
 ---
 date: 2026-08-21
+updated: 2026-12-15
 title: "9 Books Like The Pillars of the Earth"
 description: "Master builders, medieval politics, and lives spent raising something that outlasts them — 9 books to read after Ken Follett's The Pillars of the Earth."
 ogTitle: "9 Books Like The Pillars of the Earth"
@@ -20,6 +21,10 @@ ctaText: 'If Follett hooked you with builders, <em>The Split Pomegranate</em> is
 Follett's trick was recognizing that construction *is* drama: decades-long stakes, ruinous costs, politics at every level from quarry to crown, and a payoff you can stand inside. Lives spent raising something that will outlast every person who touched it.
 
 If that's the itch, these nine books scratch it.
+
+<div class="quick-answer">
+  <p><strong>Short answer:</strong> if you loved <em>The Pillars of the Earth</em>, read <em>World Without End</em> by Ken Follett, <em>The Heaven Tree</em> by Edith Pargeter, <em>Cathedral of the Sea</em> by Ildefonso Falcones and <em>The Physician</em> by Noah Gordon. For the closest match, start with <em>World Without End</em>, Follett's own sequel. For medieval builders in the Crusader East, there is my own <em>The Split Pomegranate</em> (2026), about a Jewish engineer in Damascus and a Templar mason.</p>
+</div>
 
 ## 1. World Without End by Ken Follett (2007)
 

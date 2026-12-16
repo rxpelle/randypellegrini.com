@@ -1,5 +1,6 @@
 ---
 date: 2026-04-04
+updated: 2026-12-15
 title: "10 Best Medieval Thriller Books"
 description: "Monasteries, plagues, coded manuscripts, and political intrigue. These are the 10 best thrillers set in the medieval period — from the Dark Ages to the Reformation."
 ogTitle: "10 Best Medieval Thriller Books"
@@ -22,6 +23,10 @@ The medieval period gets a bad reputation in popular imagination. "The Dark Ages
 But if you actually read the history, the medieval world was ferociously intellectual, deeply political, and saturated with secrets. Monasteries were intelligence networks. Manuscripts were weapons. The Church controlled information the way tech companies control data today. And the politics — succession crises, crusades, heresies, civil wars — make *Game of Thrones* look restrained.
 
 Which is why it's the perfect setting for thrillers. These ten books prove it.
+
+<div class="quick-answer">
+  <p><strong>Short answer:</strong> the best medieval thrillers are <em>The Name of the Rose</em> by Umberto Eco, the Cadfael Chronicles by Ellis Peters, <em>Dissolution</em> by C.J. Sansom and <em>The Pillars of the Earth</em> by Ken Follett. If you read only one, start with <em>The Name of the Rose</em>. The newest on the list is my own <em>The Aethelred Cipher</em> (2026), set in Mainz, Germany, in 1347, where a scribe is hunted by a secret order as the plague arrives.</p>
+</div>
 
 ## 1. The Name of the Rose by Umberto Eco (1980)
 

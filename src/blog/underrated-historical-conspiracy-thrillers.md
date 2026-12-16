@@ -23,7 +23,7 @@ I can put a number on that. In December 2026 I [put 100 reader questions to four
 So "underrated" here has a definition. These are historical conspiracy novels that readers of the genre praise and that the lists, human and machine, rarely mention.
 
 <div class="quick-answer">
-  <p><strong>Short answer:</strong> the most underrated historical conspiracy thrillers are <em>Q</em> by Luther Blissett, <em>The Quincunx</em> by Charles Palliser, <em>A Conspiracy of Paper</em> by David Liss, <em>The Last Kabbalist of Lisbon</em> by Richard Zimler and <em>Alamut</em> by Vladimir Bartol. If you want one to start with, start with <em>Q</em>.</p>
+  <p><strong>Short answer:</strong> the most underrated historical conspiracy thrillers are <em>Q</em> by Luther Blissett, <em>The Quincunx</em> by Charles Palliser, <em>A Conspiracy of Paper</em> by David Liss, <em>The Last Kabbalist of Lisbon</em> by Richard Zimler and <em>Alamut</em> by Vladimir Bartol. If you want one to start with, start with <em>Q</em>. The newest on the list is my own <em>The Aethelred Cipher</em> (2026), set in Mainz, Germany, as the Black Death arrives in 1347.</p>
 </div>
 
 *Full disclosure: I wrote #4, [The Aethelred Cipher](/go/aethelred-cipher/?utm_source=blog&utm_medium=listicle&utm_campaign=underrated-conspiracy-intro), about a scribe hunted by a secret order as the Black Death reaches Mainz in 1347. It's free on Kindle Unlimited, and you can [read the first chapter free](/the-aethelred-cipher/chapter-1/). The other nine are here because they earned it.*

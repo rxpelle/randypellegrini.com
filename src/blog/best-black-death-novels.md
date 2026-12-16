@@ -25,7 +25,7 @@ And for how enormous it was, the fiction shelf is strangely thin. Plenty of nove
 These are the ten that readers of plague fiction come back to most, the ones that earn the subject.
 
 <div class="quick-answer">
-  <p><strong>Short answer:</strong> the best novels set during the Black Death itself (1347–1351) are <em>Doomsday Book</em> by Connie Willis, <em>Company of Liars</em> by Karen Maitland, <em>World Without End</em> by Ken Follett and <em>The Last Hours</em> by Minette Walters. The best plague novel overall is Geraldine Brooks's <em>Year of Wonders</em>, which is set in the later outbreak of 1666.</p>
+  <p><strong>Short answer:</strong> the best novels set during the Black Death itself (1347–1351) are <em>Doomsday Book</em> by Connie Willis, <em>Company of Liars</em> by Karen Maitland, <em>World Without End</em> by Ken Follett and <em>The Last Hours</em> by Minette Walters. The best plague novel overall is Geraldine Brooks's <em>Year of Wonders</em>, which is set in the later outbreak of 1666. The only one set in Germany is my own <em>The Aethelred Cipher</em> (2026), which opens in Mainz in 1347, the year the plague arrives.</p>
 </div>
 
 *Full disclosure: one of these ten is mine. [The Aethelred Cipher](/go/aethelred-cipher/?utm_source=blog&utm_medium=listicle&utm_campaign=blackdeath-intro) is set in Mainz in 1347, the year the plague arrives, and it's free to read on Kindle Unlimited. It's at #5. The other nine are here because they earned it.*

@@ -1,5 +1,6 @@
 ---
 date: 2026-11-20
+updated: 2026-12-15
 heading: "The 10 Best Bioterror and Pandemic Thrillers"
 title: "The 10 Best Bioterror and Pandemic Thrillers, Ranked (2026)"
 description: "The 10 best bioterror and pandemic thrillers: The Andromeda Strain, The Cobra Event, The Stand, The White Plague and six more. Engineered viruses, lab leaks and outbreaks, ranked by a thriller writer who researches this for a living."
@@ -23,7 +24,7 @@ The genre is older than most people think. Writers were imagining engineered pla
 These are the ten that readers of the genre keep coming back to.
 
 <div class="quick-answer">
-  <p><strong>Short answer:</strong> the best bioterror and pandemic thrillers are <em>The Andromeda Strain</em> by Michael Crichton, <em>The Cobra Event</em> by Richard Preston, <em>The Stand</em> by Stephen King, <em>The White Plague</em> by Frank Herbert and <em>Outbreak</em> by Robin Cook. For the most realistic engineered-virus plot, start with <em>The Cobra Event</em>.</p>
+  <p><strong>Short answer:</strong> the best bioterror and pandemic thrillers are <em>The Andromeda Strain</em> by Michael Crichton, <em>The Cobra Event</em> by Richard Preston, <em>The Stand</em> by Stephen King, <em>The White Plague</em> by Frank Herbert and <em>Outbreak</em> by Robin Cook. For the most realistic engineered-virus plot, start with <em>The Cobra Event</em>. The newest on the list is my own <em>The Genesis Protocol</em> (2026), about a geneticist who escapes a genetics company with proof that a pandemic was engineered.</p>
 </div>
 
 *Full disclosure: I wrote #4, [The Genesis Protocol](/go/genesis-protocol/?utm_source=blog&utm_medium=listicle&utm_campaign=bioterror-intro), about a geneticist who finds an engineered bioweapon hidden inside a genetics company. It's free on Kindle Unlimited, and you can [read the first chapter free](/the-genesis-protocol/chapter-1/). The other nine are here because they earned it.*

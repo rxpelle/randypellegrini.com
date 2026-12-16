@@ -1,5 +1,6 @@
 ---
 date: 2026-11-02
+updated: 2026-12-15
 title: "The 10 Best Novels About the Fall of Rome"
 description: "Looking for novels about the fall of Rome? The 10 best, ranked: Eagle in the Snow, Julian, Count Belisarius, The Lantern Bearers and more, from the frozen Rhine of 406 to the last legion leaving Britain."
 ogTitle: "The 10 Best Novels About the Fall of Rome"
@@ -20,6 +21,10 @@ ctaButtonText: "See the series"
 Rome did not fall on a date. The year everyone learns, 476, is a bookkeeping entry: a Germanic general named Odoacer deposed a teenage emperor nobody had voted for and mailed the imperial regalia to Constantinople, and most people in Italy went to work the next morning. The real thing took a century and a half and happened in pieces, on the Rhine, in Britain, in Africa, in the minds of people who kept expecting the legions to come back.
 
 That is why novelists love it. Everyone in the period is improvising. The generals are holding frontiers with no reinforcements, the bishops are running cities because nobody else will, and the barbarians are mostly men who wanted to be Roman and were told no. I have a book set in the middle of it, and I have ranked the ten below by how well they catch that feeling of a system failing while the paperwork continues.
+
+<div class="quick-answer">
+  <p><strong>Short answer:</strong> the best novels about the fall of Rome are <em>Eagle in the Snow</em> by Wallace Breem, <em>Julian</em> by Gore Vidal, <em>Count Belisarius</em> by Robert Graves and <em>The Lantern Bearers</em> by Rosemary Sutcliff. If you read only one, start with <em>Eagle in the Snow</em>. The newest on the list is my own <em>What Augustine Hid</em> (2026), set in Roman North Africa from 387 to 430 CE, with Augustine of Hippo at its center as the Vandals approach.</p>
+</div>
 
 ## 1. Eagle in the Snow by Wallace Breem (1970)
 

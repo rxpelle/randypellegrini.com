@@ -1,5 +1,6 @@
 ---
 date: 2026-11-02
+updated: 2026-12-15
 title: "10 Books Like The Red Tent by Anita Diamant"
 description: "Loved The Red Tent? Here are 10 novels that do what Diamant did: hand the story to the women the record left out, from Dinah's tent to Magdala to the court of King David."
 ogTitle: "10 Books Like The Red Tent by Anita Diamant"
@@ -22,6 +23,10 @@ Genesis 34 gives Dinah one chapter and no lines. She goes out to visit the women
 What readers found was not a retelling so much as a reversal. The tent where the women bleed and give birth and tell stories is the center of the world, and the patriarchs are the ones offstage. Shechem is the man Dinah chose. The brothers are the crime. And the whole thing is carried by the texture of ordinary work: bread, midwifery, the moon, the inheritance of recipes and grudges from mother to daughter.
 
 I have a book in this tradition and I'll tell you where it sits. The ten below all share Diamant's method: take a woman the record mentions and dismisses, and trust that her ordinary life is the history.
+
+<div class="quick-answer">
+  <p><strong>Short answer:</strong> if you loved <em>The Red Tent</em>, read <em>The Book of Longings</em> by Sue Monk Kidd, <em>Circe</em> by Madeline Miller, <em>The Dovekeepers</em> by Alice Hoffman and <em>The Secret Chord</em> by Geraldine Brooks. If you read only one, start with <em>The Book of Longings</em>. The newest on the list is my own <em>Love Remembers in Silence</em> (2026), told through Mary of Magdala, a merchant and teacher in Roman Judea.</p>
+</div>
 
 ## 1. The Book of Longings by Sue Monk Kidd (2020)
 

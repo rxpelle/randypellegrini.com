@@ -1,5 +1,6 @@
 ---
 date: 2026-04-04
+updated: 2026-12-15
 title: "10 Books Like The Name of the Rose"
 description: "If you loved Umberto Eco's medieval mystery, here are 10 books with monastic intrigue, coded manuscripts, and intellectual puzzles that scratch the same itch."
 ogTitle: "10 Books Like The Name of the Rose"
@@ -24,6 +25,10 @@ You know the one. The claustrophobic abbey. The intellectual detective who's sma
 It's a hard book to follow. Eco was doing something nobody had really done before — writing a genuine philosophical novel inside a genuine murder mystery inside a genuine piece of medieval historical fiction. Most imitators get one of those three right and fumble the other two.
 
 But some books come close. Some take the same raw ingredients — monasteries, manuscripts, dangerous knowledge, medieval politics — and cook something equally compelling. I've spent years reading in this space (occupational hazard when you write historical conspiracy thrillers), and these are the ones that actually delivered.
+
+<div class="quick-answer">
+  <p><strong>Short answer:</strong> if you loved <em>The Name of the Rose</em>, read the Cadfael Chronicles by Ellis Peters, <em>An Instance of the Fingerpost</em> by Iain Pears, <em>The Club Dumas</em> by Arturo Pérez-Reverte and <em>Dissolution</em> by C.J. Sansom. For another monk who solves murders, start with Cadfael. For a cipher in monastic manuscripts during the plague year 1347, there is my own <em>The Aethelred Cipher</em> (2026).</p>
+</div>
 
 *Full disclosure: I wrote #3, [The Aethelred Cipher](/go/aethelred-cipher/?utm_source=blog&utm_medium=listicle&utm_campaign=rose-intro), about a cipher hidden in plague-era monastic manuscripts. If an Eco-style abbey mystery is what you're after, it's free on Kindle Unlimited. The other nine are the books that got me through those three months.*
 

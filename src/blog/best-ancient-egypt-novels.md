@@ -1,5 +1,6 @@
 ---
 date: 2026-12-02
+updated: 2026-12-15
 heading: "The 10 Best Novels Set in Ancient Egypt"
 title: "The 10 Best Novels Set in Ancient Egypt, Ranked (2026)"
 description: "The 10 best novels set in ancient Egypt: The Egyptian, River God, Child of the Morning, Death Comes as the End and six more, ranked."
@@ -23,7 +24,7 @@ I set the start of my third book in Egypt at the end of the Bronze Age, when the
 These are the ten that readers of the period keep coming back to.
 
 <div class="quick-answer">
-  <p><strong>Short answer:</strong> the best novels set in ancient Egypt are <em>The Egyptian</em> by Mika Waltari, <em>River God</em> by Wilbur Smith, <em>Akhenaten: Dweller in Truth</em> by Naguib Mahfouz, and <em>Child of the Morning</em> by Pauline Gedge. If you read only one, start with <em>The Egyptian</em>. For a murder mystery, try Agatha Christie's <em>Death Comes as the End</em>.</p>
+  <p><strong>Short answer:</strong> the best novels set in ancient Egypt are <em>The Egyptian</em> by Mika Waltari, <em>River God</em> by Wilbur Smith, <em>Akhenaten: Dweller in Truth</em> by Naguib Mahfouz, and <em>Child of the Morning</em> by Pauline Gedge. If you read only one, start with <em>The Egyptian</em>. For a murder mystery, try Agatha Christie's <em>Death Comes as the End</em>. The newest on the list is my own <em>The First Key</em> (2026), about a royal physician in Egypt in 1177 BCE, at the end of the Bronze Age.</p>
 </div>
 
 *Full disclosure: I wrote #5, [The First Key](/go/first-key/?utm_source=blog&utm_medium=listicle&utm_campaign=ancient-egypt-intro), about a royal physician in Egypt at the end of the Bronze Age. It's free on Kindle Unlimited. The other nine are here because they earned it.*

@@ -1,5 +1,6 @@
 ---
 date: 2026-04-06
+updated: 2026-12-15
 title: "10 Books Like The Book of Longings"
 description: "If you loved Sue Monk Kidd's reimagining of Mary Magdalene, here are 10 novels that give voice to the women history silenced — from ancient Egypt to the early church."
 ogTitle: "10 Books Like The Book of Longings"
@@ -22,6 +23,10 @@ ctaButtonText: "See the series"
 Sue Monk Kidd gave voice to someone who'd been voiceless for two thousand years. And when I finished the book, I wanted more. Not more of the same — more of *that*. More ancient women refusing to disappear. More biblical history rewritten from the margins. More novels that treat the women who shaped the ancient world as protagonists rather than footnotes.
 
 These are the ten best I've found.
+
+<div class="quick-answer">
+  <p><strong>Short answer:</strong> if you loved <em>The Book of Longings</em>, read <em>The Red Tent</em> by Anita Diamant, <em>Circe</em> by Madeline Miller, <em>The Passion of Mary Magdalen</em> by Elizabeth Cunningham and <em>The Lilac Girls</em> by Martha Hall Kelly. If you read only one, start with <em>The Red Tent</em>. The newest on the list is my own <em>The First Key</em> (2026), about a royal physician in Bronze Age Egypt and the generations of women who carry her work forward.</p>
+</div>
 
 ## 1. The Red Tent by Anita Diamant (1997)
 

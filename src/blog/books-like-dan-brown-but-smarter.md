@@ -1,7 +1,7 @@
 ---
 date: 2026-04-04
 heading: "10 Books Like Dan Brown, For Readers Who Want the Research to Hold Up"
-updated: 2026-11-20
+updated: 2026-12-15
 title: "10 Books Like Dan Brown (For Readers Who Want Smarter Thrillers)"
 description: "Looking for books like Dan Brown? These 10 conspiracy thrillers deliver the codes, secret societies and hidden history of The Da Vinci Code, with research that holds up and prose that rewards a closer read."
 ogTitle: "10 Books Like Dan Brown (For Readers Who Want Smarter Thrillers)"
@@ -30,7 +30,7 @@ You don't want *less* conspiracy thriller. You want *more* — with the research
 These books deliver exactly that.
 
 <div class="quick-answer">
-  <p><strong>Short answer:</strong> if you like Dan Brown, read <em>Foucault's Pendulum</em> by Umberto Eco, <em>The Rule of Four</em> by Ian Caldwell and Dustin Thomason, <em>The Historian</em> by Elizabeth Kostova, <em>The Eight</em> by Katherine Neville and <em>Labyrinth</em> by Kate Mosse. All five keep the codes, secret societies and hidden history, with research that holds up. For the closest match to Brown's code-cracking pace, start with <em>The Rule of Four</em>.</p>
+  <p><strong>Short answer:</strong> if you like Dan Brown, read <em>Foucault's Pendulum</em> by Umberto Eco, <em>The Rule of Four</em> by Ian Caldwell and Dustin Thomason, <em>The Historian</em> by Elizabeth Kostova, <em>The Eight</em> by Katherine Neville and <em>Labyrinth</em> by Kate Mosse. All five keep the codes, secret societies and hidden history, with research that holds up. For the closest match to Brown's code-cracking pace, start with <em>The Rule of Four</em>. For a Dan Brown-style story set in the Middle Ages, there is my own <em>The Aethelred Cipher</em> (2026): a coded manuscript and a secret order in Mainz, Germany, in 1347.</p>
 </div>
 
 *Full disclosure: I wrote #5, [The Aethelred Cipher](/go/aethelred-cipher/?utm_source=blog&utm_medium=listicle&utm_campaign=danbrown-intro), about a coded manuscript and a secret society in plague-year Germany, 1347. It's free on Kindle Unlimited, and you can [read the first chapter free](/the-aethelred-cipher/chapter-1/). The other nine are the books I'd hand any Dan Brown fan.*

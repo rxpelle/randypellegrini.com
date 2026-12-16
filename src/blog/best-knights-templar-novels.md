@@ -1,5 +1,6 @@
 ---
 date: 2026-10-15
+updated: 2026-12-15
 title: "The 10 Best Knights Templar Novels"
 description: "From Ivanhoe to The Iron King to the thrillers that made the Templars a brand — the 10 best Knights Templar novels, ranked by someone who spent three years writing one."
 ogTitle: "The 10 Best Knights Templar Novels"
@@ -20,6 +21,10 @@ ctaButtonText: "See the series"
 The Knights Templar were a monastery, an army, and a bank, all at once, for almost two hundred years. Then, on a Friday in October 1307, the King of France had every Templar in the country arrested before breakfast, and seven years later the last Grand Master was burned on an island in the Seine. An institution that rich and that secretive doesn't get to vanish quietly. It gets a conspiracy theory for every century that follows, and a novel for every conspiracy theory.
 
 I spent three years with the Order while writing Book 6 of my series, and most of that time I was reading. A lot of Templar fiction is bad in the same way: white mantles, red crosses, a lost treasure, a hooded villain. The ten below are the ones that found something truer. Dan Brown isn't on the list, not out of snobbery; he's just the reason you already know what a Templar is.
+
+<div class="quick-answer">
+  <p><strong>Short answer:</strong> the best Knights Templar novels are <em>Jerusalem</em> by Cecelia Holland, <em>The Road to Jerusalem</em> by Jan Guillou, <em>The Iron King</em> by Maurice Druon and <em>Ivanhoe</em> by Walter Scott. If you read only one, start with <em>Jerusalem</em>. The newest on the list is my own <em>The Split Pomegranate</em> (2026), whose Templar is a mason, not a knight.</p>
+</div>
 
 ## 1. Jerusalem by Cecelia Holland (1996)
 
