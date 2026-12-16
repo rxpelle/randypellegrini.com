@@ -5,7 +5,7 @@ pagination:
   alias: topic
 permalink: "/ai-recommended/{{ topic.slug }}/"
 eleventyComputed:
-  fullTitle: "The {{ topic.short | replace('books like', 'Books Like') }} AI Recommends Most (2026 Data) | Randy Pellegrini"
+  fullTitle: "The {{ topic.head }} AI Recommends Most (2026 Data) | Randy Pellegrini"
   description: "Which {{ topic.short }} do ChatGPT, Gemini, Perplexity and Claude recommend? Counts from {{ topic.answers }} answers: {{ topic.books[0].title }}, {{ topic.books[1].title }}, {{ topic.books[2].title }} and more."
 ---
 {% extends "base.njk" %}
@@ -44,7 +44,7 @@ eleventyComputed:
 <div class="article-container">
   <div class="article-header reveal">
     <p class="eyebrow"><a href="/ai-recommended/">AI recommendation data</a></p>
-    <h1>The {{ topic.short | replace('books like', 'Books Like') }} AI Recommends Most</h1>
+    <h1>The {{ topic.head }} AI Recommends Most</h1>
     <p class="article-meta">Data collected {{ aiRecs.collected }} by Randy Pellegrini · {{ topic.answers }} answers from four engines</p>
   </div>
 
