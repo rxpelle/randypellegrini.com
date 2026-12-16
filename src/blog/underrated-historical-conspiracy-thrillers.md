@@ -11,8 +11,8 @@ permalink: /blog/underrated-historical-conspiracy-thrillers/
 excerpt: "Ask for a historical conspiracy thriller and you get the same three books. I counted. These are ten novels the usual lists skip, with the numbers to show how rarely they come up."
 prevPost: "/blog/ai-book-recommendations-study/"
 prevTitle: "I Asked 4 AI Engines for Book Recommendations 1,200 Times"
-nextPost: null
-nextTitle: null
+nextPost: "/blog/novels-about-mary-magdalene/"
+nextTitle: "8 Novels About Mary Magdalene"
 ctaText: '<em>The Aethelred Cipher</em> is my own entry in this genre: a scribe, an iron key and a cipher in manuscript margins as the Black Death reaches Mainz in 1347. <a href="/the-aethelred-cipher/chapter-1/">Read the first chapter free</a>.'
 ---
 
