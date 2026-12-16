@@ -11,8 +11,8 @@ permalink: /blog/ai-book-recommendations-study/
 excerpt: "I put 100 reader questions to ChatGPT, Gemini, Perplexity and Claude, three times each, and counted every book they named and every site they cited. Fewer than 1 in 100 of the books were self-published."
 prevPost: "/blog/best-ancient-egypt-novels/"
 prevTitle: "The 10 Best Novels Set in Ancient Egypt"
-nextPost: null
-nextTitle: null
+nextPost: "/blog/underrated-historical-conspiracy-thrillers/"
+nextTitle: "10 Underrated Historical Conspiracy Thrillers"
 ctaTitle: "The Books Behind the Question"
 ctaText: 'I ran this study because I write the kind of books these questions ask about. <em>The Architecture of Survival</em> is an 8-book historical thriller series spanning 3,200 years, six books out. It starts with <em>The Aethelred Cipher</em>.'
 ctaButtonUrl: "/books/"
