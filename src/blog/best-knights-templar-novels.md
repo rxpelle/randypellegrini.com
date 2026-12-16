@@ -105,6 +105,10 @@ Same title, different book, and the one I'd hand to anyone who's tired of lost t
 
 Jecks's Baldwin is a Templar in the aftermath: a man whose whole adult life was declared a heresy, trying to live quietly in a county that doesn't know what he was. That is the Templar story almost nobody tells, and it took a village-mystery series to tell it.
 
+## New Since 2024
+
+- ***Templar Traitor* by Angus Donald (2025).** In 1241, with the Mongols at the edge of Austria, German knights capture a Mongol scout who turns out to be Robert of Hadlow, an English former Templar who has ridden with them for twenty years. First of The Mongol Knight series, and based on a real case.
+
 ---
 
 ## Why the Templars Keep Coming Back

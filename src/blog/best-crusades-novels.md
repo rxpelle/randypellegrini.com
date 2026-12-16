@@ -105,6 +105,18 @@ A cheat — it's set in England and Wales under King John, not Outremer. But Par
 
 Pargeter also wrote the Brother Cadfael mysteries as Ellis Peters, and Cadfael himself is a retired crusader. Consider this her answer to what the fighting was for.
 
+## New Since 2024
+
+- ***Sword Brethren* by Jon Byrne (2024).** The crusade most novels skip: the Baltic one. An English knight joins the Livonian Brothers of the Sword in the war against the pagans around Riga. First of the Northern Crusader Chronicles.
+
+## Also Often Recommended
+
+In December 2026 I [asked four AI search engines 100 book questions](/blog/ai-book-recommendations-study/). For Crusades fiction, these were among the titles they named most that are not in my ten:
+
+- ***The Road to Jerusalem* by Jan Guillou (1998)**, named in 35 of 72 answers. Arn Magnusson, a Swedish nobleman raised in a monastery, on his way to becoming a Templar. First of the Crusades Trilogy, and #2 on my [Knights Templar list](/blog/best-knights-templar-novels/).
+- ***Baudolino* by Umberto Eco (2000)**, 21 of 72. A gifted liar tells his life story to a Byzantine historian while Constantinople burns in the Fourth Crusade, 1204.
+- ***Knight with Armour* by Alfred Duggan (1950)**, 17 of 72. An ordinary Norman knight on the First Crusade, from England to the walls of Jerusalem. Duggan's *Count Bohemond* is #5 above.
+
 ---
 
 ## Why the Crusades Still Work

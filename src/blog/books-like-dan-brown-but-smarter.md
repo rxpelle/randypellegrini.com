@@ -122,6 +122,19 @@ An archaeologist in modern-day southern France discovers skeletons and symbols i
 
 Outsold everything in the UK except *The Da Vinci Code* the year it was published. Same dual-timeline, ancient-secret formula as Brown, but grounded in the real and devastating history of the Cathar genocide. The Cathars were actually suppressed by the Catholic Church. The crusade actually happened. The historical violence is real, which gives the modern-day mystery stakes Brown's plots borrow but never earn.
 
+## New Since 2024
+
+- ***The Secret of Secrets* by Dan Brown (2025).** Brown's own answer to the question: the sixth Robert Langdon novel, set mostly in Prague, where the noetic scientist Katherine Solomon disappears before a lecture at Prague Castle.
+
+## Also Often Recommended
+
+In December 2026 I [asked four AI search engines 100 book questions](/blog/ai-book-recommendations-study/). For "books like Dan Brown," these were among the titles they named most that are not in my ten. All four are closer to Brown's pace than to Eco's:
+
+- ***The Templar Legacy* by Steve Berry (2006)**, named in 47 of 60 answers. The first Cotton Malone novel: a former government agent, the lost Templar archive and Rennes-le-Château.
+- ***The Last Templar* by Raymond Khoury (2005)**, 47 of 60. Four horsemen dressed as Templars ride into the Metropolitan Museum and steal a medieval decoder.
+- ***Map of Bones* by James Rollins (2005)**, 29 of 60. The bones of the Magi are stolen from Cologne Cathedral, and a covert science team follows them.
+- ***The Secret Supper* by Javier Sierra (2004)**, 18 of 60. Milan, 1497: an inquisitor is sent to find out what Leonardo is hiding in *The Last Supper*.
+
 ---
 
 ## The Common Thread

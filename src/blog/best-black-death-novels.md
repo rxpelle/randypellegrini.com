@@ -111,6 +111,21 @@ A flu kills most of humanity in weeks; twenty years later a traveling Shakespear
 
 "Survival is insufficient" is the company's motto, and the book's argument. Every plague novel is secretly about what people carry out of the fire. This one says it out loud.
 
+## New Since 2024
+
+Two recent novels set in the first plague years have started to show up in recommendations:
+
+- ***Eleanore of Avignon* by Elizabeth DeLozier (2024).** Avignon, 1347. A young midwife and herbalist becomes apprentice to Guy de Chauliac, the pope's physician, as the plague reaches the city and a witch-hunt begins.
+- ***The Stone Witch of Florence* by Anna Rasche (2024).** Florence, 1348. Ginevra di Gasparo, exiled for healing with gemstones, is called back to find a thief of holy relics while the plague empties the city.
+
+## Also Often Recommended
+
+In December 2026 I [asked four AI search engines 100 book questions](/blog/ai-book-recommendations-study/). For Black Death fiction, these were among the titles they named most that are not in my ten:
+
+- ***The Decameron* by Giovanni Boccaccio (c. 1353)**, named in 34 of 72 answers. Ten young Florentines leave the city during the plague of 1348 and tell a hundred stories in ten days. Its opening pages describe the plague in Florence from within living memory.
+- ***The Turn of Midnight* by Minette Walters (2018)**, 29 of 72. The sequel to *The Last Hours*, following the people of Develish after the first wave has passed.
+- ***Between Two Fires* by Christopher Buehlman (2012)**, 28 of 72. Horror, not history: a disgraced knight escorts an orphaned girl across plague-struck France in 1348 while something worse than the disease walks the roads.
+
 ---
 
 ## Why Plague Fiction Works
