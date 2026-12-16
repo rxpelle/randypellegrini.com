@@ -57,7 +57,7 @@ module.exports = function () {
     {
       slug: "genesis-protocol",
       oneLine:
-        "The Genesis Protocol (2026) by Randy Pellegrini is a bioterror thriller set from 2019 to 2025: geneticist Dr. Sarah Chen escapes a genetics company with proof that a pandemic was engineered. It is Book 2 of The Architecture of Survival and stands alone.",
+        "The Genesis Protocol (2026) by Randy Pellegrini is a bioterror thriller set from 2019 to 2024: geneticist Dr. Sarah Chen escapes a genetics company with proof that a pandemic was engineered. It is Book 2 of The Architecture of Survival and stands alone.",
       sampleUrl: "/the-genesis-protocol/chapter-1/",
       title: "The Genesis Protocol",
       seriesPosition: 2,
@@ -67,13 +67,13 @@ module.exports = function () {
       ogCover: "/assets/book2-cover.jpg",
       coverW: 600,
       coverH: 954,
-      era: "Modern Era, 2019–2025",
+      era: "Modern Era, 2019–2024",
       tagline:
         "Forty-three seconds to escape the building. Four billion lives on the line. And a truth the world will never be allowed to hear.",
       metaDescription:
-        "Geneticist Sarah Chen has forty-three seconds to escape with proof that the pandemic was engineered. Book 2 of The Architecture of Survival, set 2019–2025.",
+        "Geneticist Sarah Chen has forty-three seconds to escape with proof that the pandemic was engineered. Book 2 of The Architecture of Survival, set 2019–2024.",
       facts: [
-        { label: "Setting", value: "Modern Era, 2019&ndash;2025" },
+        { label: "Setting", value: "Modern Era, 2019&ndash;2024" },
         { label: "Generation", value: "112 of 112" },
         { label: "Length", value: "~75,000 words" },
         { label: "Released", value: "March 2026" },

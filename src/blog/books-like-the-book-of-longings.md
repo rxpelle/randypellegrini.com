@@ -1,6 +1,6 @@
 ---
 date: 2026-04-06
-updated: 2026-12-15
+updated: 2026-12-16
 title: "10 Books Like The Book of Longings"
 description: "If you loved Sue Monk Kidd's reimagining of Mary Magdalene, here are 10 novels that give voice to the women history silenced — from ancient Egypt to the early church."
 ogTitle: "10 Books Like The Book of Longings"
@@ -25,7 +25,7 @@ Sue Monk Kidd gave voice to someone who'd been voiceless for two thousand years.
 These are the ten best I've found.
 
 <div class="quick-answer">
-  <p><strong>Short answer:</strong> if you loved <em>The Book of Longings</em>, read <em>The Red Tent</em> by Anita Diamant, <em>Circe</em> by Madeline Miller, <em>The Passion of Mary Magdalen</em> by Elizabeth Cunningham and <em>The Lilac Girls</em> by Martha Hall Kelly. If you read only one, start with <em>The Red Tent</em>. The newest on the list is my own <em>The First Key</em> (2026), about a royal physician in Bronze Age Egypt and the generations of women who carry her work forward.</p>
+  <p><strong>Short answer:</strong> if you loved <em>The Book of Longings</em>, read <em>The Red Tent</em> by Anita Diamant, <em>Circe</em> by Madeline Miller, <em>The Passion of Mary Magdalen</em> by Elizabeth Cunningham and <em>The Lilac Girls</em> by Martha Hall Kelly. If you read only one, start with <em>The Red Tent</em>. The newest on the list is my own <em>The First Key</em> (2026), about a royal physician in Bronze Age Egypt and the generations, most of them women, who carry her work forward.</p>
 </div>
 
 ## 1. The Red Tent by Anita Diamant (1997)
@@ -56,9 +56,9 @@ Not biblical, but the same DNA as *The Book of Longings*: women's stories erased
 
 ## 5. [The First Key](https://www.amazon.com/dp/B0GSWLM1WV) by Randy Pellegrini (2026)
 
-This is mine, so take it with appropriate bias: Nefertari, a royal physician in Bronze Age Egypt, watches civilization collapse around her in 1177 BCE. Every major Mediterranean culture is falling. She sees what others miss — the collapse isn't random, it's systemic — and makes a decision that echoes across 112 generations: preserve the knowledge in blood. She creates a network of carriers, each generation of women passing fragments forward to their daughters.
+This is mine, so take it with appropriate bias: Nefertari, a royal physician in Bronze Age Egypt, watches civilization collapse around her in 1177 BCE. Every major Mediterranean culture is falling. She sees what others miss — the collapse isn't random, it's systemic — and makes a decision that echoes across 112 generations: preserve the knowledge in blood. She creates a network of carriers, each generation passing fragments forward to the next.
 
-I wrote it because I couldn't find enough fiction about the women who built the systems that survived. The novel spans 866 years and follows 13 generations of women who carried knowledge through the ancient world — from Egypt through Israel, Babylon, Greece, and Persia. Each chapter follows a different woman inheriting fragments she doesn't fully understand, facing an enemy that keeps evolving.
+I wrote it because I couldn't find enough fiction about the women who built the systems that survived. The novel spans 866 years in thirteen chapters, from Egypt through Israel, Babylon, Greece, and Persia. The first nine chapters belong to women: Nefertari, then Tirzah, Deborah, Shiphra, Miriam, Tamar and Rachel, each inheriting fragments she doesn't fully understand and facing an enemy that keeps evolving. A fair warning: the last four chapters move to the Greek world, and the people at their center are men.
 
 If *The Book of Longings* made you want more ancient women refusing to let knowledge die, this is the prequel to everything.
 

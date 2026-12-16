@@ -55,7 +55,7 @@ The organizing principle is systems thinking. Each book introduces one new conce
 - **Book 5: What Augustine Hid** (Late-antique North Africa, 387&ndash;430 CE): Institutional co-option
 - **Book 6: The Split Pomegranate** (Damascus, Jerusalem &amp; Languedoc, 1140&ndash;1187 CE): Network topology
 - **Book 1: The Aethelred Cipher** (Black Death, 1347 CE): The meta-pattern&mdash;seeing the system itself
-- **Book 2: The Genesis Protocol** (Modern era, 2018&ndash;2025 CE): Complete understanding&mdash;the 3,200-year view
+- **Book 2: The Genesis Protocol** (Modern era, 2019&ndash;2024 CE): Complete understanding&mdash;the 3,200-year view
 
 A reader who follows the series from beginning to end will learn systems thinking through story&mdash;not through lectures, but through watching characters discover, apply, and teach these concepts across centuries. By the final book, the reader should be able to see the patterns in their own world.
 
@@ -63,7 +63,7 @@ A reader who follows the series from beginning to end will learn systems thinkin
 
 ## Why Not Chronological?
 
-The books aren't numbered in chronological order. Book 1 is set in 1347. Book 2 in 2018. Book 3 goes back to 1189 BCE. This was deliberate.
+The books aren't numbered in chronological order. Book 1 is set in 1347. Book 2 in 2019. Book 3 goes back to 1189 BCE. This was deliberate.
 
 *The Aethelred Cipher* (Book 1) is the entry point because it's the most accessible—a medieval thriller with a clear protagonist, urgent stakes, and a mystery that unfolds through discovery. Readers enter the series through Thomas's eyes, learning about the Order and the cipher system alongside him.
 
