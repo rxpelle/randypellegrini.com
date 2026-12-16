@@ -58,7 +58,7 @@ Follett makes cathedral construction into a thriller, which sounds impossible un
 
 ## 5. [The Aethelred Cipher](https://www.amazon.com/dp/B0GJTGCHS2) by Randy Pellegrini (2026)
 
-Mine. Set in Mainz in 1347, the year the Black Death arrives in Europe and starts killing half of everyone.
+Mine, set in Mainz in 1347, the year the Black Death arrives in Europe and starts killing half of everyone.
 
 A dying monk presses an iron key into a scribe's hands, and the coded trail leads through manuscript marginalia to a secret society operating since ancient Egypt. The medieval thread runs through monastic scriptoriums where monks embed hidden messages in illuminated manuscripts — a practice that's historically documented. The cipher traditions are real. The encoding methods are real. I built the thriller on a foundation of actual monastic practice.
 

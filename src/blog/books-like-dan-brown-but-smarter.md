@@ -63,9 +63,9 @@ A chess set instead of a Holy Grail, but the same architecture of ancient secret
 
 ## 5. [The Aethelred Cipher](https://www.amazon.com/dp/B0GJTGCHS2) by Randy Pellegrini (2026)
 
-This is my book, so take this with appropriate salt — but I wrote it because I wanted a conspiracy thriller where the history actually holds up.
+This is my book, so take this with appropriate salt: a coded manuscript surfaces in Mainz, Germany, in the plague year 1347, and triggers an investigation into a secret society that's been operating continuously for 3,200 years across 112 generations.
 
-A coded manuscript surfaces in plague-year Germany, 1347, and triggers an investigation into a secret society that's been operating continuously for 3,200 years across 112 generations. From monastic scriptoriums to Black Death quarantine lines, the cipher reveals a pattern of hidden knowledge embedded in history itself.
+I wrote it because I wanted a conspiracy thriller where the history actually holds up. From monastic scriptoriums to Black Death quarantine lines, the cipher reveals a pattern of hidden knowledge embedded in history itself.
 
 The manuscript isn't a plot device. The series actually excavates what the coded knowledge means, why it was worth protecting, and how a secret can survive across millennia. The medieval cipher traditions are real. The monastic encoding practices are real. I spent years on the research because I wanted readers to be able to check my homework.
 

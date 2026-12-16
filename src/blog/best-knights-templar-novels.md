@@ -46,9 +46,9 @@ George R. R. Martin has said this is the original *Game of Thrones*, and for onc
 
 ## 4. [The Split Pomegranate](https://www.amazon.com/dp/B0HDK6SGM3) by Randy Pellegrini (2026)
 
-Mine. And my Templar is a mason, not a knight.
+Mine, and my Templar is a mason, not a knight: Brother Guilhem of Carcassonne builds for the Order in the Holy Land in the years from 1140 to 1187.
 
-Brother Guilhem of Carcassonne builds for the Order in the Holy Land. He can lay a hand on worked stone or metal and know the maker, the year, the flaw waiting inside it. Across the lines of the [Second Crusade's siege of Damascus](/blog/siege-of-damascus-1148/) he meets Eschiva bint Yehiel, a Jewish engineer who keeps the city's hidden water and can do the same impossible thing. What follows is a love carried for twenty years in letters and coded seals, while the Order that shelters Guilhem moves to turn an ancient inheritance into a registry of bloodlines it can own. It runs from 1140 to the [fall of Jerusalem in 1187](/blog/hattin-1187-the-year-jerusalem-fell/).
+He can lay a hand on worked stone or metal and know the maker, the year, the flaw waiting inside it. Across the lines of the [Second Crusade's siege of Damascus](/blog/siege-of-damascus-1148/) he meets Eschiva bint Yehiel, a Jewish engineer who keeps the city's hidden water and can do the same impossible thing. What follows is a love carried for twenty years in letters and coded seals, while the Order that shelters Guilhem moves to turn an ancient inheritance into a registry of bloodlines it can own. It ends with the [fall of Jerusalem in 1187](/blog/hattin-1187-the-year-jerusalem-fell/).
 
 I wrote it because the Templars built as much as they fought, and nobody writes the builders. *The Split Pomegranate* is Book 6 of my series The Architecture of Survival, and it stands entirely on its own.
 

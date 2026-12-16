@@ -61,7 +61,7 @@ If what you loved in *Pillars* was watching competence compound over decades, th
 
 ## 5. [The Split Pomegranate](https://www.amazon.com/dp/B0HDK6SGM3) by Randy Pellegrini (2026)
 
-Mine — and I wrote it in open debt to this genre. Eschiva bint Yehiel is a Jewish engineer in twelfth-century Damascus who builds the hidden water systems of a great city. Brother Guilhem of Carcassonne is a Templar mason raising fortresses in the Holy Land. Both can do something impossible: lay a hand on worked stone or metal and know the maker, the year, the flaw waiting inside it.
+Mine, and written in open debt to this genre: Eschiva bint Yehiel is a Jewish engineer in twelfth-century Damascus who builds the hidden water systems of a great city, and Brother Guilhem of Carcassonne is a Templar mason raising fortresses in the Holy Land. Both can do something impossible: lay a hand on worked stone or metal and know the maker, the year, the flaw waiting inside it.
 
 They meet across the lines of the Second Crusade, and what follows is a love carried for twenty years in letters and coded seals — while the order sheltering Guilhem moves to own what the two of them guard. The engineering is real. What the builders can read in the stone is the fiction.
 

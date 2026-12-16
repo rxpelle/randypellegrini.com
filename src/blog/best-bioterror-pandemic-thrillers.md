@@ -49,7 +49,7 @@ The first third, the outbreak itself, is as good as pandemic fiction gets: the s
 
 ## 4. [The Genesis Protocol](/go/genesis-protocol/?utm_source=blog&utm_medium=listicle&utm_campaign=bioterror-entry) by Randy Pellegrini (2026)
 
-Mine. New Haven, 2019. Geneticist Sarah Chen reaches a source's house in the Connecticut woods and finds it burning, and what the source died protecting leads her to GenVault, a respected genetics company with an engineered bioweapon in its labs.
+Mine, and it opens in New Haven in 2019: geneticist Sarah Chen reaches a source's house in the Connecticut woods and finds it burning, and what the source died protecting leads her to GenVault, a respected genetics company with an engineered bioweapon in its labs.
 
 She gets out of the building with forty-three seconds to spare and an archive proving that THRESHOLD, a program to reduce the world's population by four billion, is real and already deployed. I wanted a bioterror thriller where the genetics holds up and the people behind the weapon have an argument you can't dismiss in a sentence. That last part is the hardest thing in the genre, and the thing I care about most.
 

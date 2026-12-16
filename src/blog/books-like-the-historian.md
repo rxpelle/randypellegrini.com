@@ -46,9 +46,7 @@ Zafón sold millions of these and it's easy to see why: a gothic Barcelona, a se
 
 ## 4. [The Aethelred Cipher](https://www.amazon.com/dp/B0GJTGCHS2) by Randy Pellegrini (2026)
 
-Mine, and I'll tell you exactly where the Kostova is in it.
-
-Mainz, 1347. Thomas of Eltville is a young scribe whose mentor is murdered in front of him and, dying, presses an iron key into his hands. The key unlocks a cipher hidden in the margins of manuscripts across Europe, and the cipher points to an order that has been tending human bloodlines, and human catastrophes, for a very long time. Thomas runs, with a cloth merchant whose father the Order tortured to death and a fourteen-year-old girl carrying forty generations of knowledge in her blood, while the Black Death comes up the Rhine behind them.
+Mine, set in Mainz in 1347: Thomas of Eltville is a young scribe whose mentor is murdered in front of him and, dying, presses an iron key into his hands. The key unlocks a cipher hidden in the margins of manuscripts across Europe, and the cipher points to an order that has been tending human bloodlines, and human catastrophes, for a very long time. Thomas runs, with a cloth merchant whose father the Order tortured to death and a fourteen-year-old girl carrying forty generations of knowledge in her blood, while the Black Death comes up the Rhine behind them.
 
 The dying mentor, the document that shouldn't exist, the trail through libraries, the sense that the archive is watching you back: that is the Kostova inheritance, and I took it on purpose. What I added is a cipher you can almost reconstruct and a plague that isn't a backdrop.
 

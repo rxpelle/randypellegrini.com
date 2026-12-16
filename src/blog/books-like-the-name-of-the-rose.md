@@ -50,9 +50,9 @@ The difference is setting. Pears places his mystery at the exact hinge point bet
 
 ## 3. [The Aethelred Cipher](https://www.amazon.com/dp/B0GJTGCHS2) by Randy Pellegrini (2026)
 
-Full disclosure — this one's mine. But I wrote it specifically because I wanted more of what *The Name of the Rose* gave me, and I couldn't find enough of it.
+Full disclosure, this one's mine: a coded manuscript surfaces in Mainz in 1347, and the trail leads through monastic scriptoriums, plague-emptied streets, and a conspiracy that's been operating for over two thousand years.
 
-A coded manuscript surfaces in Mainz in 1347, and the trail leads through monastic scriptoriums, plague-emptied streets, and a conspiracy that's been operating for over two thousand years. The cipher isn't a MacGuffin — the series actually excavates what the coded knowledge means and why it was worth protecting across 112 generations.
+I wrote it specifically because I wanted more of what *The Name of the Rose* gave me, and I couldn't find enough of it. The cipher isn't a MacGuffin — the series actually excavates what the coded knowledge means and why it was worth protecting across 112 generations.
 
 I set the medieval thread in Black Death Germany because Eco's monastery showed what a scriptorium under pressure looks like — and no pressure compares to 1347. Medieval monks really did embed hidden messages in illuminated manuscripts. The tradition of encoded monastic knowledge is real, and I wanted to build a thriller around that fact.
 

@@ -48,9 +48,9 @@ It is long and it is lush, and some readers find Hoffman's prose too rich. I thi
 
 ## 4. [Love Remembers in Silence](https://www.amazon.com/dp/B0GX2TG21Y) by Randy Pellegrini (2026)
 
-Mine, and here is the Diamant in it.
+Mine, set in Roman Judea between 26 and 42 CE and told through Mary of Magdala, written here as a merchant and a teacher.
 
-Mary of Magdala gets more mentions in the gospels than most of the apostles, and the church spent fourteen centuries turning her into a prostitute she never was. Strip that away and what the texts actually show is a woman with money, a town's name attached to hers like a title, and a place at the cross when the men had run. I wrote her as what that evidence suggests: a merchant, a teacher, the one who organized the movement's women and kept it fed, in Roman Judea between 26 and 42 CE.
+Mary of Magdala gets more mentions in the gospels than most of the apostles, and the church spent fourteen centuries turning her into a prostitute she never was. Strip that away and what the texts actually show is a woman with money, a town's name attached to hers like a title, and a place at the cross when the men had run. I wrote her as what that evidence suggests: a merchant, a teacher, the one who organized the movement's women and kept it fed.
 
 The love story at the center is the one the tradition could not say out loud, and the gospel she writes is the one the world would bury. The move is Diamant's: the woman the text mentions and dismisses turns out to be the one who was keeping the account. What I added is a thread that runs under the whole series, a chain of carriers who have held knowledge across civilizations, and Mary's recognition that she is part of something far older than the men around her understand.
 

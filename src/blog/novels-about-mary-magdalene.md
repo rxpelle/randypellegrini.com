@@ -50,7 +50,7 @@ Fredriksson was one of Sweden's best-selling novelists, and this is a novel abou
 
 ## 4. [Love Remembers in Silence](/go/love-remembers/?utm_source=blog&utm_medium=listicle&utm_campaign=magdalene-entry) by Randy Pellegrini (2026)
 
-Mine. Strip away the sermon and what the gospels actually show is a woman with money, a town's name attached to hers like a title, and a place at the cross when the men had run. I wrote her as what that evidence suggests: a merchant, a teacher, the one who organized the movement's women and kept it fed, in Roman Judea between 26 and 42 CE.
+Mine, set in Roman Judea between 26 and 42 CE and told through Mary of Magdala. Strip away the sermon and what the gospels actually show is a woman with money, a town's name attached to hers like a title, and a place at the cross when the men had run. I wrote her as what that evidence suggests: a merchant, a teacher, the one who organized the movement's women and kept it fed.
 
 The love story at the center is the one the tradition could not say out loud, and the gospel she writes is the one the world would bury. It is not devotional fiction. It is a literary retelling in the line of Roberts and Fredriksson, and it carries a thread that runs under my whole series: a chain of people who have kept knowledge alive across the fall of one civilization after another.
 

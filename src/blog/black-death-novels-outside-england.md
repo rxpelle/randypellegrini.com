@@ -48,7 +48,7 @@ This is horror, and it does not hide it: the war in Heaven has spilled into Fran
 
 ## 4. [The Aethelred Cipher](/go/aethelred-cipher/?utm_source=blog&utm_medium=listicle&utm_campaign=blackdeath-europe-entry) by Randy Pellegrini (2026) — Germany
 
-Mine. Mainz, on the Rhine, from 1347 to 1350. A dying monk presses an iron key into the hands of Thomas of Eltville, a young scribe, and the coded trail leads through manuscript marginalia to a secret order that has been tracking plagues, and the people who survive them, for a very long time.
+Mine, set in Mainz, on the Rhine, from 1347 to 1350: a dying monk presses an iron key into the hands of Thomas of Eltville, a young scribe, and the coded trail leads through manuscript marginalia to a secret order that has been tracking plagues, and the people who survive them, for a very long time.
 
 A German cathedral city is where the plague years were at their most political: an archbishop, a merchant class, a large Jewish community, and a disease that everyone needed someone to blame for. The plague epidemiology is as accurate as I could make it. The conspiracy is the fiction that ties it together.
 

@@ -46,9 +46,7 @@ This is the fall viewed from the far side, when Constantinople tried to reverse 
 
 ## 4. [What Augustine Hid](https://www.amazon.com/dp/B0H34DZVXS) by Randy Pellegrini (2026)
 
-Mine, and here is where it sits.
-
-Hippo Regius, 410 CE. Augustine is fifty-six, twenty-three years a bishop, and the refugees from the sack of Rome have begun arriving at his gate asking where his God was. A dying courier is dropped at the basilica carrying a papyrus older than the empire, a document that has predicted, with awful accuracy, the fall of every civilization before this one. Augustine recognizes the handwriting of a network his mother taught him to watch for, the one he has carried a piece of bronze for since the night she died at Ostia.
+Mine, and it opens in Hippo Regius, North Africa, in 410 CE: Augustine is fifty-six, twenty-three years a bishop, and the refugees from the sack of Rome have begun arriving at his gate asking where his God was. A dying courier is dropped at the basilica carrying a papyrus older than the empire, a document that has predicted, with awful accuracy, the fall of every civilization before this one. Augustine recognizes the handwriting of a network his mother taught him to watch for, the one he has carried a piece of bronze for since the night she died at Ostia.
 
 He has twenty years before the Vandals cross from Spain and twenty years to decide what cannot be allowed to burn. The sack, the refugees, the siege of Hippo and Augustine's death in the third month of it are all history. The papyrus and the network are mine, and what he hides inside *The City of God* is the premise of the book. Possidius, who was there, records that the church library survived the siege. I started from that sentence.
 

@@ -46,7 +46,7 @@ The frame matters: a Jewish scribe recording a Muslim sultan's war against Chris
 
 ## 4. [The Split Pomegranate](https://www.amazon.com/dp/B0HDK6SGM3) by Randy Pellegrini (2026)
 
-Mine. Damascus, Jerusalem, and the Languedoc, 1140 to 1187 — the years between the Second Crusade and the fall of Jerusalem.
+Mine, set in Damascus, Jerusalem and the Languedoc from 1140 to 1187, the years that run through the Second Crusade to the fall of Jerusalem.
 
 Eschiva bint Yehiel is a Jewish engineer in Damascus who can lay a hand on worked stone or metal and know the maker, the year, the flaw waiting inside it. Brother Guilhem of Carcassonne, a Templar mason, can do the same impossible thing. When they meet across the lines of the Second Crusade, each recognizes in the other the one truth neither can say aloud — and begins a love carried for twenty years in letters and coded seals, while the Order that shelters Guilhem moves to turn an ancient inheritance into a registry of bloodlines it can own.
 

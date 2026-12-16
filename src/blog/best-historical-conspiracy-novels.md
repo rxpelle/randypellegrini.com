@@ -58,9 +58,7 @@ Published before *The Da Vinci Code* existed. Neville built the template: dual t
 
 ## 5. [The Aethelred Cipher](https://www.amazon.com/dp/B0GJTGCHS2) by Randy Pellegrini (2026)
 
-My contribution to this genre.
-
-A coded manuscript, surfacing in Mainz as the Black Death arrives in 1347, reveals a secret society that has operated continuously for 3,200 years across 112 generations, from ancient Egypt through medieval Germany to the present. The cipher is the entry point to a pattern of hidden knowledge embedded in the architecture of history itself.
+My contribution to this genre: a coded manuscript, surfacing in Mainz as the Black Death arrives in 1347, reveals a secret society that has operated continuously for 3,200 years across 112 generations, from ancient Egypt through medieval Germany to the present. The cipher is the entry point to a pattern of hidden knowledge embedded in the architecture of history itself.
 
 This is the first book in a planned 8-book series called *The Architecture of Survival*. Each book covers a different era: Bronze Age Egypt, Roman Judea, late-antique North Africa, the Crusader Levant, the eugenics era, and forward. The conspiracy isn't a backdrop — it's the subject. How does a secret survive across millennia? What kind of organization can operate across 112 generations? What's worth protecting for that long?
 

@@ -67,7 +67,7 @@ Maitland's medieval England is superstitious, wet, and mean, and she refuses to 
 
 ## 5. [The Aethelred Cipher](https://www.amazon.com/dp/B0GJTGCHS2) by Randy Pellegrini (2026)
 
-Mine. Mainz, 1347 — the year the Black Death arrives in the Rhineland, one year before most of the histories say it should.
+Mine, set in Mainz in 1347, the year the Black Death arrives in the Rhineland, one year before most of the histories say it should.
 
 A dying monk presses an iron key into the hands of Thomas, a young scribe, and the coded trail leads through manuscript marginalia to a secret society that has been tracking plagues — and the people who survive them — since ancient Egypt. The cipher tradition is real: medieval monks genuinely embedded hidden messages in illuminated manuscripts. The plague epidemiology is as accurate as I could make it. The conspiracy is the fiction that ties them together.
 

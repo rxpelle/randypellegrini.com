@@ -48,7 +48,7 @@ Liss won the Edgar Award for best first novel with this, and it earns the title'
 
 ## 4. [The Aethelred Cipher](/go/aethelred-cipher/?utm_source=blog&utm_medium=listicle&utm_campaign=underrated-conspiracy-entry) by Randy Pellegrini (2026)
 
-Mine, and it would be odd to call my own book underrated, so I'll say only that it is new. Mainz, 1347. Thomas of Eltville is a young scribe when a dying monk presses an iron key into his hands. The key leads to a cipher hidden in the margins of manuscripts, and the cipher leads to an order that has been tending bloodlines for a very long time.
+Mine, set in Mainz in 1347: Thomas of Eltville is a young scribe when a dying monk presses an iron key into his hands. The key leads to a cipher hidden in the margins of manuscripts, and the cipher leads to an order that has been tending bloodlines for a very long time. It would be odd to call my own book underrated, so I'll say only that it is new.
 
 Thomas runs with a cloth merchant named Margarethe, whose father the order tortured to death, while the Black Death comes up the Rhine behind them. Medieval scribes really did hide messages in manuscripts. I wanted a conspiracy novel built on that fact, set in the year the plague arrived. For the record, it came up in 4 of the 1,200 answers.
 

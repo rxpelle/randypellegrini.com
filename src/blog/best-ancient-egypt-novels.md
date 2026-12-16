@@ -55,7 +55,7 @@ This was Gedge's first novel, and it is still the one readers recommend for Hats
 
 ## 5. [The First Key](/go/first-key/?utm_source=blog&utm_medium=listicle&utm_campaign=ancient-egypt-entry) by Randy Pellegrini (2026)
 
-Mine. Pi-Ramesses, 1189 BCE. Nefertari, royal physician and scribe, is treating refugees from cities that no longer exist when a six-year-old Mycenaean girl grabs her wrist and gives directions in Egyptian, a language she has never been taught. Then Pharaoh Tausret, dying of the fever that is killing the refugees in the streets, asks Nefertari for one thing: "Make the blood carry what the scrolls can't survive."
+Mine, and it opens in Pi-Ramesses, Egypt, in 1189 BCE: Nefertari, royal physician and scribe, is treating refugees from cities that no longer exist when a six-year-old Mycenaean girl grabs her wrist and gives directions in Egyptian, a language she has never been taught. Then Pharaoh Tausret, dying of the fever that is killing the refugees in the streets, asks Nefertari for one thing: "Make the blood carry what the scrolls can't survive."
 
 Nefertari's answer is seven bronze keys and a line of living carriers. Amenhotep, her colleague and the man she has loved for twenty years, sees the same evidence and reaches the opposite conclusion: if the knowledge runs in bloodlines, then choose the bloodlines. A fair warning for readers who want Egypt from first page to last: the Egyptian chapters are the opening act, and the book follows what Nefertari started out of Egypt and across the centuries after the Bronze Age collapse. I wanted to write that collapse from inside a physician's head, where it looks less like a war and more like everything failing at once.
 
