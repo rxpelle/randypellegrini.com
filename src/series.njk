@@ -971,12 +971,13 @@ permalink: /series/
                 go back to the beginning and see how deep it goes.
               </p>
               <ol>
-                <li>Book 1: The Aethelred Cipher (1347 CE)</li>
-                <li>Book 2: The Genesis Protocol (2019 CE)</li>
-                <li>Book 3: The First Key (1177-335 BCE)</li>
-                <li>Book 4: Love Remembers in Silence (26 CE)</li>
+                <li>Book 1: The Aethelred Cipher (1347&ndash;1350 CE)</li>
+                <li>Book 2: The Genesis Protocol (2019&ndash;2025 CE)</li>
+                <li>Book 3: The First Key (1177&ndash;335 BCE)</li>
+                <li>Book 4: Love Remembers in Silence (26&ndash;42 CE)</li>
                 <li>Book 5: What Augustine Hid (387&ndash;430 CE)</li>
-                <li>Books 6&ndash;10: As published</li>
+                <li>Book 6: The Split Pomegranate (1140&ndash;1187 CE)</li>
+                <li>Books 7 and 8: As published</li>
               </ol>
             </div>
 
@@ -987,12 +988,13 @@ permalink: /series/
                 Best for re-reads — you'll catch things you missed the first time.
               </p>
               <ol>
-                <li>Book 3: The First Key (1177-335 BCE)</li>
-                <li>Book 4: Love Remembers in Silence (26 CE)</li>
+                <li>Book 3: The First Key (1177&ndash;335 BCE)</li>
+                <li>Book 4: Love Remembers in Silence (26&ndash;42 CE)</li>
                 <li>Book 5: What Augustine Hid (387&ndash;430 CE)</li>
-                <li>Book 1: The Aethelred Cipher (1347 CE)</li>
-                <li>Book 2: The Genesis Protocol (2019 CE)</li>
-                <li>Books 6&ndash;10: By time period</li>
+                <li>Book 6: The Split Pomegranate (1140&ndash;1187 CE)</li>
+                <li>Book 1: The Aethelred Cipher (1347&ndash;1350 CE)</li>
+                <li>Book 2: The Genesis Protocol (2019&ndash;2025 CE)</li>
+                <li>Books 7 and 8: By time period</li>
               </ol>
             </div>
           </div>
@@ -1030,12 +1032,9 @@ permalink: /series/
 
           <h3 style="margin-top: 32px;">Available Now</h3>
           <ul>
-            <li><strong>Book 1: The Aethelred Cipher</strong> — ~55,000 words (Published on Amazon)</li>
-            <li><strong>Book 2: The Genesis Protocol</strong> — ~75,000 words (Published on Amazon)</li>
-            <li><strong>Book 3: The First Key</strong> — ~80,000 words (Published on Amazon)</li>
-            <li><strong>Book 4: Love Remembers in Silence</strong> — ~82,000 words (Published on Amazon)</li>
-            <li><strong>Book 5: What Augustine Hid</strong> — ~80,000 words (Published on Amazon)</li>
-            <li><strong>Book 6: The Split Pomegranate</strong> — ~91,000 words (Published on Amazon)</li>
+            {%- for b in books %}{% if b.asin and b.oneLine %}
+            <li><strong>Book {{ b.seriesPosition }}: <a class="text-link" href="{{ b.pageUrl }}">{{ b.title }}</a></strong> &mdash; {{ b.oneLine }}</li>
+            {%- endif %}{% endfor %}
           </ul>
 
           <h3 style="margin-top: 24px;">In Development</h3>
