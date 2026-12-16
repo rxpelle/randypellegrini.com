@@ -128,7 +128,7 @@ Outsold everything in the UK except *The Da Vinci Code* the year it was publishe
 
 ## Also Often Recommended
 
-In December 2026 I [asked four AI search engines 100 book questions](/blog/ai-book-recommendations-study/). For "books like Dan Brown," these were among the titles they named most that are not in my ten. All four are closer to Brown's pace than to Eco's:
+In December 2026 I [asked four AI search engines 100 book questions](/blog/ai-book-recommendations-study/). For "books like Dan Brown," these were among the titles they named most that are not in my ten (the full counts are on the [data page](/ai-recommended/books-like-dan-brown/)). All four are closer to Brown's pace than to Eco's:
 
 - ***The Templar Legacy* by Steve Berry (2006)**, named in 47 of 60 answers. The first Cotton Malone novel: a former government agent, the lost Templar archive and Rennes-le-Château.
 - ***The Last Templar* by Raymond Khoury (2005)**, 47 of 60. Four horsemen dressed as Templars ride into the Metropolitan Museum and steal a medieval decoder.

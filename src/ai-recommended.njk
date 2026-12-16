@@ -1,0 +1,102 @@
+---
+pagination:
+  data: aiRecs.topics
+  size: 1
+  alias: topic
+permalink: "/ai-recommended/{{ topic.slug }}/"
+eleventyComputed:
+  fullTitle: "The {{ topic.short | replace('books like', 'Books Like') }} AI Recommends Most (2026 Data) | Randy Pellegrini"
+  description: "Which {{ topic.short }} do ChatGPT, Gemini, Perplexity and Claude recommend? Counts from {{ topic.answers }} answers: {{ topic.books[0].title }}, {{ topic.books[1].title }}, {{ topic.books[2].title }} and more."
+---
+{% extends "base.njk" %}
+
+{% block content %}
+{%- set top = topic.books[0] -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "name": "{{ topic.name | capitalize }} recommended by AI search engines, December 2026",
+      "description": "How often each book was named when ChatGPT, Gemini, Perplexity and Claude were asked {{ topic.questions | length }} reader questions about {{ topic.name }}, three times each ({{ topic.answers }} answers).",
+      "url": "{{ site.url }}{{ page.url }}",
+      "creator": { "@type": "Person", "name": "Randy Pellegrini", "url": "{{ site.url }}/about/" },
+      "datePublished": "2026-12-15",
+      "temporalCoverage": "2026-12",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isBasedOn": "{{ site.url }}/blog/ai-book-recommendations-study/",
+      "variableMeasured": "Number of answers naming each book"
+    },
+    {
+      "@type": "ItemList",
+      "name": "{{ topic.name | capitalize }} AI search engines recommend most",
+      "numberOfItems": {{ topic.books | length }},
+      "itemListElement": [
+        {%- for b in topic.books %}
+        { "@type": "ListItem", "position": {{ loop.index }}, "item": { "@type": "Book", "name": {{ b.title | dump | safe }}, "author": { "@type": "Person", "name": {{ b.author | dump | safe }} } } }{% if not loop.last %},{% endif %}
+        {%- endfor %}
+      ]
+    }
+  ]
+}
+</script>
+<div class="article-container">
+  <div class="article-header reveal">
+    <p class="eyebrow"><a href="/ai-recommended/">AI recommendation data</a></p>
+    <h1>The {{ topic.short | replace('books like', 'Books Like') }} AI Recommends Most</h1>
+    <p class="article-meta">Data collected {{ aiRecs.collected }} by Randy Pellegrini · {{ topic.answers }} answers from four engines</p>
+  </div>
+
+  <div class="article-body reveal delay-1">
+    <div class="quick-answer">
+      <p><strong>Short answer:</strong> asked about {{ topic.name }}, AI search engines named <em>{{ top.title }}</em> by {{ top.author }} most often: in {{ top.count }} of {{ topic.answers }} answers ({{ top.pct }}%). Next came <em>{{ topic.books[1].title }}</em> by {{ topic.books[1].author }} ({{ topic.books[1].count }}) and <em>{{ topic.books[2].title }}</em> by {{ topic.books[2].author }} ({{ topic.books[2].count }}).</p>
+    </div>
+
+    <p>This page is data, not a ranking of mine. In {{ aiRecs.collected }} I put {{ topic.questions | length }} reader questions about {{ topic.name }} to ChatGPT, Gemini, Perplexity and Claude, three times each, with web search on. That makes {{ topic.answers }} answers, {{ topic.perEngine }} per engine. The table counts how many of those answers named each book. The method and the full results are in <a href="/blog/ai-book-recommendations-study/">the study</a>.</p>
+
+    <h2>The table</h2>
+    <p>Every title named in at least {{ topic.min }} of the {{ topic.answers }} answers. The last four columns show how many of each engine's {{ topic.perEngine }} answers named it.</p>
+
+    <table>
+      <thead>
+        <tr><th>#</th><th>Book</th><th>Author</th><th>First published</th><th>Answers (of {{ topic.answers }})</th>{% for e in aiRecs.engines %}<th>{{ e }}</th>{% endfor %}</tr>
+      </thead>
+      <tbody>
+        {%- for b in topic.books %}
+        <tr><td>{{ b.rank }}</td><td><em>{{ b.title }}</em>{% if b.note %} <small>({{ b.note }})</small>{% endif %}</td><td>{{ b.author }}</td><td>{{ b.year }}</td><td>{{ b.count }} ({{ b.pct }}%)</td>{% for n in b.engines %}<td>{{ n }}</td>{% endfor %}</tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+
+    <p>Books with the same count share a rank. Titles are listed as the engines named them, so a series and one of its volumes can appear separately, and a few nonfiction titles appear because the engines offered them alongside the novels.</p>
+
+    <h2>The questions asked</h2>
+    <ul>
+      {%- for q in topic.questions %}
+      <li>&ldquo;{{ q }}&rdquo;</li>
+      {%- endfor %}
+    </ul>
+
+    <h2>Where my own book stands</h2>
+    {%- set m = topic.mine %}
+    <p>I write in this area, so here is the number for my own novel. <em><a href="/go/{{ m.slug }}/?utm_source=site&utm_medium=data-page&utm_campaign=airec-{{ topic.slug }}">{{ m.title }}</a></em> (2026), {{ m.fact }}, was named in {{ m.count }} of the {{ topic.answers }} answers{% if m.count > 0 %} (ChatGPT {{ m.engines[0] }}, Gemini {{ m.engines[1] }}, Perplexity {{ m.engines[2] }}, Claude {{ m.engines[3] }}){% endif %}. It is self-published, and across the whole study only 21 of the 2,858 books the engines named could be identified as self-published.</p>
+
+    <h2>What the numbers do and do not show</h2>
+    <ul>
+      <li>They show what four AI search engines said in {{ aiRecs.collected }}. They are not sales figures, reader ratings or my opinion of the books.</li>
+      <li>The same engine asked the same question twice gave a noticeably different list, so small differences between counts mean little.</li>
+      <li>For my own ranked list with a paragraph on each book, see <a href="{{ topic.listUrl }}">{{ topic.listTitle }}</a>.</li>
+    </ul>
+
+    <p><small>You may reuse these counts with a link to this page.</small></p>
+
+    <h2>Other topics</h2>
+    <ul>
+      {%- for t in aiRecs.topics %}{% if t.slug != topic.slug %}
+      <li><a href="/ai-recommended/{{ t.slug }}/">The {{ t.short }} AI recommends most</a></li>
+      {%- endif %}{% endfor %}
+    </ul>
+  </div>
+</div>
+{% endblock %}

@@ -111,7 +111,7 @@ Pargeter also wrote the Brother Cadfael mysteries as Ellis Peters, and Cadfael h
 
 ## Also Often Recommended
 
-In December 2026 I [asked four AI search engines 100 book questions](/blog/ai-book-recommendations-study/). For Crusades fiction, these were among the titles they named most that are not in my ten:
+In December 2026 I [asked four AI search engines 100 book questions](/blog/ai-book-recommendations-study/). For Crusades fiction, these were among the titles they named most that are not in my ten (the full counts are on the [data page](/ai-recommended/crusades-novels/)):
 
 - ***The Road to Jerusalem* by Jan Guillou (1998)**, named in 35 of 72 answers. Arn Magnusson, a Swedish nobleman raised in a monastery, on his way to becoming a Templar. First of the Crusades Trilogy, and #2 on my [Knights Templar list](/blog/best-knights-templar-novels/).
 - ***Baudolino* by Umberto Eco (2000)**, 21 of 72. A gifted liar tells his life story to a Byzantine historian while Constantinople burns in the Fourth Crusade, 1204.

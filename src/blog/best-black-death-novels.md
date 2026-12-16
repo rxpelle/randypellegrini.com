@@ -120,7 +120,7 @@ Two recent novels set in the first plague years have started to show up in recom
 
 ## Also Often Recommended
 
-In December 2026 I [asked four AI search engines 100 book questions](/blog/ai-book-recommendations-study/). For Black Death fiction, these were among the titles they named most that are not in my ten:
+In December 2026 I [asked four AI search engines 100 book questions](/blog/ai-book-recommendations-study/). For Black Death fiction, these were among the titles they named most that are not in my ten (the full counts are on the [data page](/ai-recommended/black-death-novels/)):
 
 - ***The Decameron* by Giovanni Boccaccio (c. 1353)**, named in 34 of 72 answers. Ten young Florentines leave the city during the plague of 1348 and tell a hundred stories in ten days. Its opening pages describe the plague in Florence from within living memory.
 - ***The Turn of Midnight* by Minette Walters (2018)**, 29 of 72. The sequel to *The Last Hours*, following the people of Develish after the first wave has passed.

@@ -55,6 +55,11 @@ Book 8, *Held* (the series finale, 2050), is in revision.
 ## Original research
 
 - [What AI recommends when readers ask for a book](https://randypellegrini.com/blog/ai-book-recommendations-study/): 100 reader questions put to ChatGPT, Gemini, Perplexity and Claude three times each (1,200 answers, December 2026), with the full data to download
+- [What AI recommends, by topic](https://randypellegrini.com/ai-recommended/): counts of how often each book was named, per topic
+- [Black Death novels AI recommends most](https://randypellegrini.com/ai-recommended/black-death-novels/)
+- [Crusades novels AI recommends most](https://randypellegrini.com/ai-recommended/crusades-novels/)
+- [Knights Templar novels AI recommends most](https://randypellegrini.com/ai-recommended/knights-templar-novels/)
+- [Books like Dan Brown AI recommends most](https://randypellegrini.com/ai-recommended/books-like-dan-brown/)
 
 ## Coffee cup reading (tasseography)
 

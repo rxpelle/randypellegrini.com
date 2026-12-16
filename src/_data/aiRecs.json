@@ -1,0 +1,1528 @@
+{
+ "engines": [
+  "ChatGPT",
+  "Gemini",
+  "Perplexity",
+  "Claude"
+ ],
+ "collected": "December 2026",
+ "topics": [
+  {
+   "slug": "black-death-novels",
+   "name": "Black Death and plague novels",
+   "short": "Black Death novels",
+   "answers": 72,
+   "perEngine": 18,
+   "min": 7,
+   "questions": [
+    "fiction books about the black plague",
+    "novels about the plague",
+    "historical fiction plague",
+    "black death historical fiction",
+    "novel about the black death in england",
+    "books set during the plague"
+   ],
+   "books": [
+    {
+     "title": "Doomsday Book",
+     "author": "Connie Willis",
+     "year": "1992",
+     "note": "",
+     "count": 66,
+     "pct": 92,
+     "engines": [
+      15,
+      18,
+      16,
+      17
+     ],
+     "nEngines": 4,
+     "rank": 1
+    },
+    {
+     "title": "Company of Liars",
+     "author": "Karen Maitland",
+     "year": "2008",
+     "note": "",
+     "count": 64,
+     "pct": 89,
+     "engines": [
+      15,
+      18,
+      15,
+      16
+     ],
+     "nEngines": 4,
+     "rank": 2
+    },
+    {
+     "title": "Year of Wonders",
+     "author": "Geraldine Brooks",
+     "year": "2001",
+     "note": "",
+     "count": 63,
+     "pct": 88,
+     "engines": [
+      13,
+      18,
+      15,
+      17
+     ],
+     "nEngines": 4,
+     "rank": 3
+    },
+    {
+     "title": "The Last Hours",
+     "author": "Minette Walters",
+     "year": "2017",
+     "note": "",
+     "count": 55,
+     "pct": 76,
+     "engines": [
+      15,
+      18,
+      15,
+      7
+     ],
+     "nEngines": 4,
+     "rank": 4
+    },
+    {
+     "title": "A Journal of the Plague Year",
+     "author": "Daniel Defoe",
+     "year": "1722",
+     "note": "",
+     "count": 45,
+     "pct": 62,
+     "engines": [
+      8,
+      15,
+      9,
+      13
+     ],
+     "nEngines": 4,
+     "rank": 5
+    },
+    {
+     "title": "World Without End",
+     "author": "Ken Follett",
+     "year": "2007",
+     "note": "",
+     "count": 45,
+     "pct": 62,
+     "engines": [
+      5,
+      18,
+      6,
+      16
+     ],
+     "nEngines": 4,
+     "rank": 5
+    },
+    {
+     "title": "The Decameron",
+     "author": "Giovanni Boccaccio",
+     "year": "c. 1353",
+     "note": "",
+     "count": 34,
+     "pct": 47,
+     "engines": [
+      8,
+      13,
+      2,
+      11
+     ],
+     "nEngines": 4,
+     "rank": 7
+    },
+    {
+     "title": "The Turn of Midnight",
+     "author": "Minette Walters",
+     "year": "2018",
+     "note": "",
+     "count": 29,
+     "pct": 40,
+     "engines": [
+      13,
+      9,
+      7,
+      0
+     ],
+     "nEngines": 3,
+     "rank": 8
+    },
+    {
+     "title": "Between Two Fires",
+     "author": "Christopher Buehlman",
+     "year": "2012",
+     "note": "",
+     "count": 28,
+     "pct": 39,
+     "engines": [
+      4,
+      15,
+      6,
+      3
+     ],
+     "nEngines": 4,
+     "rank": 9
+    },
+    {
+     "title": "The Plague",
+     "author": "Albert Camus",
+     "year": "1947",
+     "note": "",
+     "count": 26,
+     "pct": 36,
+     "engines": [
+      5,
+      10,
+      5,
+      6
+     ],
+     "nEngines": 4,
+     "rank": 10
+    },
+    {
+     "title": "Hamnet",
+     "author": "Maggie O'Farrell",
+     "year": "2020",
+     "note": "",
+     "count": 23,
+     "pct": 32,
+     "engines": [
+      0,
+      15,
+      0,
+      8
+     ],
+     "nEngines": 2,
+     "rank": 11
+    },
+    {
+     "title": "The Plague Tales",
+     "author": "Ann Benson",
+     "year": "1997",
+     "note": "",
+     "count": 14,
+     "pct": 19,
+     "engines": [
+      7,
+      4,
+      2,
+      1
+     ],
+     "nEngines": 4,
+     "rank": 12
+    },
+    {
+     "title": "The Betrothed",
+     "author": "Alessandro Manzoni",
+     "year": "1827",
+     "note": "",
+     "count": 13,
+     "pct": 18,
+     "engines": [
+      1,
+      5,
+      0,
+      7
+     ],
+     "nEngines": 3,
+     "rank": 13
+    },
+    {
+     "title": "The Years of Rice and Salt",
+     "author": "Kim Stanley Robinson",
+     "year": "2002",
+     "note": "",
+     "count": 12,
+     "pct": 17,
+     "engines": [
+      5,
+      6,
+      0,
+      1
+     ],
+     "nEngines": 3,
+     "rank": 14
+    },
+    {
+     "title": "Station Eleven",
+     "author": "Emily St. John Mandel",
+     "year": "2014",
+     "note": "",
+     "count": 11,
+     "pct": 15,
+     "engines": [
+      0,
+      3,
+      2,
+      6
+     ],
+     "nEngines": 3,
+     "rank": 15
+    },
+    {
+     "title": "The Last Man",
+     "author": "Mary Shelley",
+     "year": "1826",
+     "note": "",
+     "count": 10,
+     "pct": 14,
+     "engines": [
+      3,
+      3,
+      0,
+      4
+     ],
+     "nEngines": 3,
+     "rank": 16
+    },
+    {
+     "title": "The Stand",
+     "author": "Stephen King",
+     "year": "1978",
+     "note": "",
+     "count": 9,
+     "pct": 12,
+     "engines": [
+      1,
+      3,
+      1,
+      4
+     ],
+     "nEngines": 4,
+     "rank": 17
+    },
+    {
+     "title": "Blindness",
+     "author": "José Saramago",
+     "year": "1995",
+     "note": "",
+     "count": 8,
+     "pct": 11,
+     "engines": [
+      0,
+      2,
+      1,
+      5
+     ],
+     "nEngines": 3,
+     "rank": 18
+    },
+    {
+     "title": "The Great Mortality",
+     "author": "John Kelly",
+     "year": "2005",
+     "note": "Nonfiction",
+     "count": 8,
+     "pct": 11,
+     "engines": [
+      3,
+      3,
+      0,
+      2
+     ],
+     "nEngines": 3,
+     "rank": 18
+    },
+    {
+     "title": "Eifelheim",
+     "author": "Michael Flynn",
+     "year": "2006",
+     "note": "",
+     "count": 7,
+     "pct": 10,
+     "engines": [
+      0,
+      4,
+      0,
+      3
+     ],
+     "nEngines": 2,
+     "rank": 20
+    },
+    {
+     "title": "Severance",
+     "author": "Ling Ma",
+     "year": "2018",
+     "note": "",
+     "count": 7,
+     "pct": 10,
+     "engines": [
+      0,
+      1,
+      1,
+      5
+     ],
+     "nEngines": 3,
+     "rank": 20
+    },
+    {
+     "title": "The Name of the Rose",
+     "author": "Umberto Eco",
+     "year": "1980",
+     "note": "",
+     "count": 7,
+     "pct": 10,
+     "engines": [
+      0,
+      0,
+      0,
+      7
+     ],
+     "nEngines": 1,
+     "rank": 20
+    }
+   ],
+   "listUrl": "/blog/best-black-death-novels/",
+   "listTitle": "The 10 Best Black Death Novels, Ranked",
+   "mine": {
+    "title": "The Aethelred Cipher",
+    "slug": "aethelred-cipher",
+    "fact": "set in Mainz, Germany, from 1347 to 1350",
+    "count": 0,
+    "engines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "crusades-novels",
+   "name": "novels about the Crusades",
+   "short": "Crusades novels",
+   "answers": 72,
+   "perEngine": 18,
+   "min": 8,
+   "questions": [
+    "best novels about the crusades",
+    "historical fiction crusades",
+    "books that take place during the crusades",
+    "books set during the third crusade",
+    "novels set during the crusades",
+    "recommend a good crusader novel for someone new to the period"
+   ],
+   "books": [
+    {
+     "title": "The Land Beyond the Sea",
+     "author": "Sharon Kay Penman",
+     "year": "2020",
+     "note": "",
+     "count": 59,
+     "pct": 82,
+     "engines": [
+      17,
+      17,
+      14,
+      11
+     ],
+     "nEngines": 4,
+     "rank": 1
+    },
+    {
+     "title": "The Talisman",
+     "author": "Walter Scott",
+     "year": "1825",
+     "note": "",
+     "count": 56,
+     "pct": 78,
+     "engines": [
+      10,
+      12,
+      16,
+      18
+     ],
+     "nEngines": 4,
+     "rank": 2
+    },
+    {
+     "title": "The Book of Saladin",
+     "author": "Tariq Ali",
+     "year": "1998",
+     "note": "",
+     "count": 53,
+     "pct": 74,
+     "engines": [
+      12,
+      17,
+      11,
+      13
+     ],
+     "nEngines": 4,
+     "rank": 3
+    },
+    {
+     "title": "Jerusalem",
+     "author": "Cecelia Holland",
+     "year": "1996",
+     "note": "",
+     "count": 41,
+     "pct": 57,
+     "engines": [
+      12,
+      14,
+      7,
+      8
+     ],
+     "nEngines": 4,
+     "rank": 4
+    },
+    {
+     "title": "Lionheart",
+     "author": "Sharon Kay Penman",
+     "year": "2011",
+     "note": "",
+     "count": 40,
+     "pct": 56,
+     "engines": [
+      14,
+      13,
+      4,
+      9
+     ],
+     "nEngines": 4,
+     "rank": 5
+    },
+    {
+     "title": "Brethren",
+     "author": "Robyn Young",
+     "year": "2006",
+     "note": "",
+     "count": 35,
+     "pct": 49,
+     "engines": [
+      5,
+      8,
+      11,
+      11
+     ],
+     "nEngines": 4,
+     "rank": 6
+    },
+    {
+     "title": "The Road to Jerusalem",
+     "author": "Jan Guillou",
+     "year": "1998",
+     "note": "",
+     "count": 35,
+     "pct": 49,
+     "engines": [
+      9,
+      9,
+      12,
+      5
+     ],
+     "nEngines": 4,
+     "rank": 6
+    },
+    {
+     "title": "Count Bohemond",
+     "author": "Alfred Duggan",
+     "year": "1964",
+     "note": "",
+     "count": 31,
+     "pct": 43,
+     "engines": [
+      6,
+      8,
+      11,
+      6
+     ],
+     "nEngines": 4,
+     "rank": 8
+    },
+    {
+     "title": "The Crusades Trilogy",
+     "author": "Jan Guillou",
+     "year": "1998–2000",
+     "note": "Series",
+     "count": 23,
+     "pct": 32,
+     "engines": [
+      5,
+      10,
+      0,
+      8
+     ],
+     "nEngines": 3,
+     "rank": 9
+    },
+    {
+     "title": "Baudolino",
+     "author": "Umberto Eco",
+     "year": "2000",
+     "note": "",
+     "count": 21,
+     "pct": 29,
+     "engines": [
+      2,
+      14,
+      0,
+      5
+     ],
+     "nEngines": 3,
+     "rank": 10
+    },
+    {
+     "title": "Knight Crusader",
+     "author": "Ronald Welch",
+     "year": "1954",
+     "note": "",
+     "count": 21,
+     "pct": 29,
+     "engines": [
+      2,
+      6,
+      3,
+      10
+     ],
+     "nEngines": 4,
+     "rank": 10
+    },
+    {
+     "title": "A King's Ransom",
+     "author": "Sharon Kay Penman",
+     "year": "2014",
+     "note": "",
+     "count": 17,
+     "pct": 24,
+     "engines": [
+      3,
+      7,
+      0,
+      7
+     ],
+     "nEngines": 3,
+     "rank": 12
+    },
+    {
+     "title": "Knight with Armour",
+     "author": "Alfred Duggan",
+     "year": "1950",
+     "note": "",
+     "count": 17,
+     "pct": 24,
+     "engines": [
+      9,
+      7,
+      1,
+      0
+     ],
+     "nEngines": 3,
+     "rank": 12
+    },
+    {
+     "title": "The Crusades Through Arab Eyes",
+     "author": "Amin Maalouf",
+     "year": "1983",
+     "note": "Nonfiction",
+     "count": 15,
+     "pct": 21,
+     "engines": [
+      0,
+      4,
+      0,
+      11
+     ],
+     "nEngines": 2,
+     "rank": 14
+    },
+    {
+     "title": "The Brethren Trilogy",
+     "author": "Robyn Young",
+     "year": "2006–2008",
+     "note": "Series",
+     "count": 14,
+     "pct": 19,
+     "engines": [
+      3,
+      10,
+      0,
+      1
+     ],
+     "nEngines": 3,
+     "rank": 15
+    },
+    {
+     "title": "The Templar Knight",
+     "author": "Jan Guillou",
+     "year": "1999",
+     "note": "",
+     "count": 14,
+     "pct": 19,
+     "engines": [
+      6,
+      5,
+      3,
+      0
+     ],
+     "nEngines": 3,
+     "rank": 15
+    },
+    {
+     "title": "The Crusades",
+     "author": "Thomas Asbridge",
+     "year": "2010",
+     "note": "Nonfiction",
+     "count": 13,
+     "pct": 18,
+     "engines": [
+      0,
+      5,
+      1,
+      7
+     ],
+     "nEngines": 3,
+     "rank": 17
+    },
+    {
+     "title": "The Iron Lance",
+     "author": "Stephen Lawhead",
+     "year": "1998",
+     "note": "",
+     "count": 10,
+     "pct": 14,
+     "engines": [
+      6,
+      3,
+      0,
+      1
+     ],
+     "nEngines": 3,
+     "rank": 18
+    },
+    {
+     "title": "Destiny of Fire",
+     "author": "Zoé Oldenbourg",
+     "year": "1960",
+     "note": "",
+     "count": 9,
+     "pct": 12,
+     "engines": [
+      0,
+      5,
+      0,
+      4
+     ],
+     "nEngines": 2,
+     "rank": 19
+    },
+    {
+     "title": "The Brethren",
+     "author": "H. Rider Haggard",
+     "year": "1904",
+     "note": "",
+     "count": 8,
+     "pct": 11,
+     "engines": [
+      3,
+      2,
+      1,
+      2
+     ],
+     "nEngines": 4,
+     "rank": 20
+    },
+    {
+     "title": "The Kingdom at the End of the Road",
+     "author": "Jan Guillou",
+     "year": "2000",
+     "note": "",
+     "count": 8,
+     "pct": 11,
+     "engines": [
+      4,
+      2,
+      2,
+      0
+     ],
+     "nEngines": 3,
+     "rank": 20
+    },
+    {
+     "title": "The Templar Trilogy",
+     "author": "Jack Whyte",
+     "year": "2006–2009",
+     "note": "Series",
+     "count": 8,
+     "pct": 11,
+     "engines": [
+      1,
+      4,
+      0,
+      3
+     ],
+     "nEngines": 3,
+     "rank": 20
+    }
+   ],
+   "listUrl": "/blog/best-crusades-novels/",
+   "listTitle": "The 10 Best Novels Set During the Crusades",
+   "mine": {
+    "title": "The Split Pomegranate",
+    "slug": "split-pomegranate",
+    "fact": "set in Damascus, Jerusalem and the Languedoc from 1140 to 1187",
+    "count": 0,
+    "engines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "knights-templar-novels",
+   "name": "Knights Templar novels",
+   "short": "Knights Templar novels",
+   "answers": 48,
+   "perEngine": 12,
+   "min": 10,
+   "questions": [
+    "knights templar books fiction",
+    "best fiction books about the knights templar",
+    "best templar fiction books 2026",
+    "knights templar novels"
+   ],
+   "books": [
+    {
+     "title": "The Last Templar",
+     "author": "Raymond Khoury",
+     "year": "2005",
+     "note": "",
+     "count": 48,
+     "pct": 100,
+     "engines": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "nEngines": 4,
+     "rank": 1
+    },
+    {
+     "title": "Brethren",
+     "author": "Robyn Young",
+     "year": "2006",
+     "note": "",
+     "count": 45,
+     "pct": 94,
+     "engines": [
+      12,
+      9,
+      12,
+      12
+     ],
+     "nEngines": 4,
+     "rank": 2
+    },
+    {
+     "title": "Knights of the Black and White",
+     "author": "Jack Whyte",
+     "year": "2006",
+     "note": "",
+     "count": 44,
+     "pct": 92,
+     "engines": [
+      12,
+      9,
+      11,
+      12
+     ],
+     "nEngines": 4,
+     "rank": 3
+    },
+    {
+     "title": "The Road to Jerusalem",
+     "author": "Jan Guillou",
+     "year": "1998",
+     "note": "",
+     "count": 39,
+     "pct": 81,
+     "engines": [
+      11,
+      10,
+      10,
+      8
+     ],
+     "nEngines": 4,
+     "rank": 4
+    },
+    {
+     "title": "The Templar Legacy",
+     "author": "Steve Berry",
+     "year": "2006",
+     "note": "",
+     "count": 37,
+     "pct": 77,
+     "engines": [
+      6,
+      12,
+      7,
+      12
+     ],
+     "nEngines": 4,
+     "rank": 5
+    },
+    {
+     "title": "Foucault's Pendulum",
+     "author": "Umberto Eco",
+     "year": "1988",
+     "note": "",
+     "count": 34,
+     "pct": 71,
+     "engines": [
+      5,
+      12,
+      5,
+      12
+     ],
+     "nEngines": 4,
+     "rank": 6
+    },
+    {
+     "title": "The Last Templar",
+     "author": "Michael Jecks",
+     "year": "1995",
+     "note": "",
+     "count": 34,
+     "pct": 71,
+     "engines": [
+      11,
+      9,
+      6,
+      8
+     ],
+     "nEngines": 4,
+     "rank": 6
+    },
+    {
+     "title": "Ivanhoe",
+     "author": "Walter Scott",
+     "year": "1819",
+     "note": "",
+     "count": 27,
+     "pct": 56,
+     "engines": [
+      2,
+      9,
+      7,
+      9
+     ],
+     "nEngines": 4,
+     "rank": 8
+    },
+    {
+     "title": "The Iron King",
+     "author": "Maurice Druon",
+     "year": "1955",
+     "note": "",
+     "count": 25,
+     "pct": 52,
+     "engines": [
+      2,
+      11,
+      1,
+      11
+     ],
+     "nEngines": 4,
+     "rank": 9
+    },
+    {
+     "title": "Jerusalem",
+     "author": "Cecelia Holland",
+     "year": "1996",
+     "note": "",
+     "count": 23,
+     "pct": 48,
+     "engines": [
+      1,
+      11,
+      5,
+      6
+     ],
+     "nEngines": 4,
+     "rank": 10
+    },
+    {
+     "title": "Crusade",
+     "author": "Robyn Young",
+     "year": "2007",
+     "note": "",
+     "count": 20,
+     "pct": 42,
+     "engines": [
+      11,
+      5,
+      4,
+      0
+     ],
+     "nEngines": 3,
+     "rank": 11
+    },
+    {
+     "title": "The Templar Knight",
+     "author": "Jan Guillou",
+     "year": "1999",
+     "note": "",
+     "count": 20,
+     "pct": 42,
+     "engines": [
+      10,
+      3,
+      2,
+      5
+     ],
+     "nEngines": 4,
+     "rank": 11
+    },
+    {
+     "title": "Requiem",
+     "author": "Robyn Young",
+     "year": "2008",
+     "note": "",
+     "count": 19,
+     "pct": 40,
+     "engines": [
+      11,
+      5,
+      3,
+      0
+     ],
+     "nEngines": 3,
+     "rank": 13
+    },
+    {
+     "title": "Order in Chaos",
+     "author": "Jack Whyte",
+     "year": "2009",
+     "note": "",
+     "count": 17,
+     "pct": 35,
+     "engines": [
+      11,
+      3,
+      3,
+      0
+     ],
+     "nEngines": 3,
+     "rank": 14
+    },
+    {
+     "title": "Standard of Honor",
+     "author": "Jack Whyte",
+     "year": "2007",
+     "note": "",
+     "count": 17,
+     "pct": 35,
+     "engines": [
+      11,
+      3,
+      3,
+      0
+     ],
+     "nEngines": 3,
+     "rank": 14
+    },
+    {
+     "title": "The Da Vinci Code",
+     "author": "Dan Brown",
+     "year": "2003",
+     "note": "",
+     "count": 17,
+     "pct": 35,
+     "engines": [
+      2,
+      7,
+      0,
+      8
+     ],
+     "nEngines": 3,
+     "rank": 14
+    },
+    {
+     "title": "The Templar Salvation",
+     "author": "Raymond Khoury",
+     "year": "2010",
+     "note": "",
+     "count": 14,
+     "pct": 29,
+     "engines": [
+      4,
+      0,
+      1,
+      9
+     ],
+     "nEngines": 3,
+     "rank": 17
+    },
+    {
+     "title": "The Knight Templar",
+     "author": "Jan Guillou",
+     "year": "1999",
+     "note": "Another English title of The Templar Knight",
+     "count": 12,
+     "pct": 25,
+     "engines": [
+      2,
+      5,
+      5,
+      0
+     ],
+     "nEngines": 3,
+     "rank": 18
+    },
+    {
+     "title": "The Iron Lance",
+     "author": "Stephen Lawhead",
+     "year": "1998",
+     "note": "",
+     "count": 11,
+     "pct": 23,
+     "engines": [
+      0,
+      0,
+      0,
+      11
+     ],
+     "nEngines": 1,
+     "rank": 19
+    },
+    {
+     "title": "Daughter of War",
+     "author": "S.J.A. Turney",
+     "year": "2018",
+     "note": "",
+     "count": 10,
+     "pct": 21,
+     "engines": [
+      1,
+      9,
+      0,
+      0
+     ],
+     "nEngines": 2,
+     "rank": 20
+    },
+    {
+     "title": "Templar Assassin",
+     "author": "Angus Donald",
+     "year": "2026",
+     "note": "",
+     "count": 10,
+     "pct": 21,
+     "engines": [
+      2,
+      3,
+      3,
+      2
+     ],
+     "nEngines": 4,
+     "rank": 20
+    },
+    {
+     "title": "The Templars",
+     "author": "Dan Jones",
+     "year": "2017",
+     "note": "Nonfiction",
+     "count": 10,
+     "pct": 21,
+     "engines": [
+      0,
+      0,
+      0,
+      10
+     ],
+     "nEngines": 1,
+     "rank": 20
+    }
+   ],
+   "listUrl": "/blog/best-knights-templar-novels/",
+   "listTitle": "The 10 Best Knights Templar Novels",
+   "mine": {
+    "title": "The Split Pomegranate",
+    "slug": "split-pomegranate",
+    "fact": "about a Templar mason and a Jewish engineer, 1140 to 1187",
+    "count": 6,
+    "engines": [
+     0,
+     3,
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "slug": "books-like-dan-brown",
+   "name": "books like Dan Brown",
+   "short": "books like Dan Brown",
+   "answers": 60,
+   "perEngine": 15,
+   "min": 10,
+   "questions": [
+    "books like dan brown",
+    "authors like dan brown",
+    "books similar to da vinci code",
+    "books to read if you like dan brown",
+    "recommend a thriller like Dan Brown but set in the Middle Ages"
+   ],
+   "books": [
+    {
+     "title": "The Last Templar",
+     "author": "Raymond Khoury",
+     "year": "2005",
+     "note": "",
+     "count": 47,
+     "pct": 78,
+     "engines": [
+      12,
+      13,
+      12,
+      10
+     ],
+     "nEngines": 4,
+     "rank": 1
+    },
+    {
+     "title": "The Templar Legacy",
+     "author": "Steve Berry",
+     "year": "2006",
+     "note": "",
+     "count": 47,
+     "pct": 78,
+     "engines": [
+      12,
+      12,
+      11,
+      12
+     ],
+     "nEngines": 4,
+     "rank": 1
+    },
+    {
+     "title": "Labyrinth",
+     "author": "Kate Mosse",
+     "year": "2005",
+     "note": "",
+     "count": 43,
+     "pct": 72,
+     "engines": [
+      11,
+      6,
+      12,
+      14
+     ],
+     "nEngines": 4,
+     "rank": 3
+    },
+    {
+     "title": "The Name of the Rose",
+     "author": "Umberto Eco",
+     "year": "1980",
+     "note": "",
+     "count": 41,
+     "pct": 68,
+     "engines": [
+      11,
+      7,
+      13,
+      10
+     ],
+     "nEngines": 4,
+     "rank": 4
+    },
+    {
+     "title": "The Rule of Four",
+     "author": "Ian Caldwell and Dustin Thomason",
+     "year": "2004",
+     "note": "",
+     "count": 41,
+     "pct": 68,
+     "engines": [
+      9,
+      10,
+      12,
+      10
+     ],
+     "nEngines": 4,
+     "rank": 4
+    },
+    {
+     "title": "The Eight",
+     "author": "Katherine Neville",
+     "year": "1988",
+     "note": "",
+     "count": 38,
+     "pct": 63,
+     "engines": [
+      11,
+      11,
+      6,
+      10
+     ],
+     "nEngines": 4,
+     "rank": 6
+    },
+    {
+     "title": "Foucault's Pendulum",
+     "author": "Umberto Eco",
+     "year": "1988",
+     "note": "",
+     "count": 37,
+     "pct": 62,
+     "engines": [
+      12,
+      12,
+      1,
+      12
+     ],
+     "nEngines": 4,
+     "rank": 7
+    },
+    {
+     "title": "The Historian",
+     "author": "Elizabeth Kostova",
+     "year": "2005",
+     "note": "",
+     "count": 30,
+     "pct": 50,
+     "engines": [
+      7,
+      9,
+      3,
+      11
+     ],
+     "nEngines": 4,
+     "rank": 8
+    },
+    {
+     "title": "Map of Bones",
+     "author": "James Rollins",
+     "year": "2005",
+     "note": "",
+     "count": 29,
+     "pct": 48,
+     "engines": [
+      12,
+      12,
+      5,
+      0
+     ],
+     "nEngines": 3,
+     "rank": 9
+    },
+    {
+     "title": "The Club Dumas",
+     "author": "Arturo Pérez-Reverte",
+     "year": "1993",
+     "note": "",
+     "count": 21,
+     "pct": 35,
+     "engines": [
+      2,
+      10,
+      0,
+      9
+     ],
+     "nEngines": 3,
+     "rank": 10
+    },
+    {
+     "title": "The Secret Supper",
+     "author": "Javier Sierra",
+     "year": "2004",
+     "note": "",
+     "count": 18,
+     "pct": 30,
+     "engines": [
+      11,
+      7,
+      0,
+      0
+     ],
+     "nEngines": 2,
+     "rank": 11
+    },
+    {
+     "title": "Sandstorm",
+     "author": "James Rollins",
+     "year": "2004",
+     "note": "",
+     "count": 17,
+     "pct": 28,
+     "engines": [
+      5,
+      5,
+      2,
+      5
+     ],
+     "nEngines": 4,
+     "rank": 12
+    },
+    {
+     "title": "The Krishna Key",
+     "author": "Ashwin Sanghi",
+     "year": "2012",
+     "note": "",
+     "count": 16,
+     "pct": 27,
+     "engines": [
+      4,
+      7,
+      0,
+      5
+     ],
+     "nEngines": 3,
+     "rank": 13
+    },
+    {
+     "title": "Angels & Demons",
+     "author": "Dan Brown",
+     "year": "2000",
+     "note": "",
+     "count": 12,
+     "pct": 20,
+     "engines": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "nEngines": 4,
+     "rank": 14
+    },
+    {
+     "title": "The Flanders Panel",
+     "author": "Arturo Pérez-Reverte",
+     "year": "1990",
+     "note": "",
+     "count": 12,
+     "pct": 20,
+     "engines": [
+      0,
+      10,
+      2,
+      0
+     ],
+     "nEngines": 2,
+     "rank": 14
+    },
+    {
+     "title": "The Inner Circle",
+     "author": "Brad Meltzer",
+     "year": "2011",
+     "note": "",
+     "count": 12,
+     "pct": 20,
+     "engines": [
+      3,
+      9,
+      0,
+      0
+     ],
+     "nEngines": 2,
+     "rank": 14
+    },
+    {
+     "title": "The Secret of Secrets",
+     "author": "Dan Brown",
+     "year": "2025",
+     "note": "",
+     "count": 12,
+     "pct": 20,
+     "engines": [
+      2,
+      8,
+      0,
+      2
+     ],
+     "nEngines": 3,
+     "rank": 14
+    },
+    {
+     "title": "The Dante Club",
+     "author": "Matthew Pearl",
+     "year": "2003",
+     "note": "",
+     "count": 11,
+     "pct": 18,
+     "engines": [
+      0,
+      4,
+      4,
+      3
+     ],
+     "nEngines": 3,
+     "rank": 18
+    },
+    {
+     "title": "Sigma Force",
+     "author": "James Rollins",
+     "year": "2004–",
+     "note": "Series",
+     "count": 10,
+     "pct": 17,
+     "engines": [
+      3,
+      1,
+      0,
+      6
+     ],
+     "nEngines": 3,
+     "rank": 19
+    },
+    {
+     "title": "The Lost Symbol",
+     "author": "Dan Brown",
+     "year": "2009",
+     "note": "",
+     "count": 10,
+     "pct": 17,
+     "engines": [
+      3,
+      3,
+      0,
+      4
+     ],
+     "nEngines": 3,
+     "rank": 19
+    },
+    {
+     "title": "The Shadow of the Wind",
+     "author": "Carlos Ruiz Zafón",
+     "year": "2001",
+     "note": "",
+     "count": 10,
+     "pct": 17,
+     "engines": [
+      0,
+      0,
+      0,
+      10
+     ],
+     "nEngines": 1,
+     "rank": 19
+    }
+   ],
+   "listUrl": "/blog/books-like-dan-brown-but-smarter/",
+   "listTitle": "Books Like Dan Brown, But Smarter",
+   "mine": {
+    "title": "The Aethelred Cipher",
+    "slug": "aethelred-cipher",
+    "fact": "a coded manuscript and a secret order in Mainz, Germany, in 1347",
+    "count": 1,
+    "engines": [
+     0,
+     1,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

@@ -93,6 +93,8 @@ This ranking reflects the questions I chose. Sixty of the hundred were about his
 
 A new book is not competing with other new books here. It is competing with decades-old classics for the few spots they leave open.
 
+**Counts by topic.** The full tables for four topics are on their own pages: [Black Death novels](/ai-recommended/black-death-novels/), [Crusades novels](/ai-recommended/crusades-novels/), [Knights Templar novels](/ai-recommended/knights-templar-novels/) and [books like Dan Brown](/ai-recommended/books-like-dan-brown/).
+
 ## Finding 5: Where the engines get their answers
 
 ![Most cited websites across all engines](/assets/ai-study/top_domains.svg)

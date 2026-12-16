@@ -1,0 +1,24 @@
+---
+fullTitle: "What AI Recommends: Book Recommendation Data by Topic (2026) | Randy Pellegrini"
+description: "Which historical novels do ChatGPT, Gemini, Perplexity and Claude recommend? Counts by topic from a December 2026 study: Black Death, Crusades, Knights Templar and books like Dan Brown."
+permalink: /ai-recommended/
+---
+{% extends "base.njk" %}
+
+{% block content %}
+<div class="article-container">
+  <div class="article-header reveal">
+    <p class="eyebrow">AI recommendation data</p>
+    <h1>What AI Recommends, by Topic</h1>
+    <p class="article-meta">Data collected {{ aiRecs.collected }} by Randy Pellegrini</p>
+  </div>
+  <div class="article-body reveal delay-1">
+    <p>In {{ aiRecs.collected }} I put 100 reader questions about books to ChatGPT, Gemini, Perplexity and Claude, three times each, and counted every book they named. <a href="/blog/ai-book-recommendations-study/">The study</a> has the method and the overall findings. These pages give the counts for one topic at a time.</p>
+    <ul>
+      {%- for t in aiRecs.topics %}
+      <li><a href="/ai-recommended/{{ t.slug }}/">The {{ t.short }} AI recommends most</a>: {{ t.answers }} answers. Most named: <em>{{ t.books[0].title }}</em> by {{ t.books[0].author }} ({{ t.books[0].count }} of {{ t.answers }}).</li>
+      {%- endfor %}
+    </ul>
+  </div>
+</div>
+{% endblock %}
