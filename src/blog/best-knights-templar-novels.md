@@ -2,7 +2,8 @@
 date: 2026-10-15
 updated: 2026-12-15
 title: "The 10 Best Knights Templar Novels"
-description: "From Ivanhoe to The Iron King to the thrillers that made the Templars a brand — the 10 best Knights Templar novels, ranked by someone who spent three years writing one."
+fullTitle: "Best Knights Templar Fiction Books: 10 Templar Novels, Ranked"
+description: "Knights Templar books for fiction readers: the 10 best Templar novels, ranked, from Ivanhoe and The Iron King to the thrillers that made the Templars a brand."
 ogTitle: "The 10 Best Knights Templar Novels"
 ogDescription: "From Ivanhoe to The Iron King to the thrillers that made the Templars a brand — the 10 best Knights Templar novels, ranked."
 number: 58

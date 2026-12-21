@@ -2,7 +2,8 @@
 date: 2026-08-23
 updated: 2026-12-15
 title: "The 10 Best Novels Set During the Crusades"
-description: "Templars, Saladin, the fall of Jerusalem — the 10 best Crusades novels ever written, from Sharon Kay Penman's masterpiece to the classics nobody reads anymore."
+fullTitle: "Best Historical Fiction About the Crusades: 10 Novels, Ranked"
+description: "Novels and fiction books about the Crusades, ranked: Templars, Saladin and the fall of Jerusalem, from Sharon Kay Penman's masterpiece to forgotten classics."
 ogTitle: "The 10 Best Novels Set During the Crusades"
 ogDescription: "Templars, Saladin, the fall of Jerusalem — the 10 best Crusades novels ever written, from Penman's masterpiece to the classics nobody reads anymore."
 number: 52
