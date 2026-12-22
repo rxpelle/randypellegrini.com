@@ -2,7 +2,8 @@
 date: 2026-06-02
 title: "Every Bronze Age Civilization Collapsed Within 50 Years of Each Other. Nobody Can Fully Explain Why."
 heading: "Every Bronze Age Civilization Collapsed Within 50 Years of Each Other. Nobody Can Fully Explain Why."
-description: "Between 1200 and 1150 BCE, nearly every major civilization in the eastern Mediterranean and the Near East fell. The Hittite Empire, Mycenaean Greece, the Levantine city-states, Babylon — all of them, in about the time a long-lived human can be alive. The leading theories all agree on one thing: it was not a single cause."
+fullTitle: "The Bronze Age Collapse: Why Its Great Civilizations Disappeared"
+description: "Why did the Bronze Age collapse? By 1150 BCE the Hittites, Mycenaean Greece and the Levantine cities had fallen. The leading theories, and why no one cause works."
 ogTitle: "Every Bronze Age Civilization Collapsed Within 50 Years"
 ogDescription: "Between 1200 and 1150 BCE, nearly every major civilization in the eastern Mediterranean fell. Nobody can fully explain why."
 number: 43
