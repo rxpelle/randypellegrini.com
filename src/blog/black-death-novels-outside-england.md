@@ -11,8 +11,8 @@ permalink: /blog/black-death-novels-outside-england/
 excerpt: "The plague crossed Italy and France before it reached England and went on into Germany and Scandinavia, but most Black Death novels in English are set in an English village. These eight are not."
 prevPost: "/blog/novels-about-mary-magdalene/"
 prevTitle: "8 Novels About Mary Magdalene"
-nextPost: null
-nextTitle: null
+nextPost: "/blog/books-like-michael-crichton/"
+nextTitle: "Books Like Michael Crichton: 10 Science Thrillers, Ranked (2026)"
 ctaText: '<em>The Aethelred Cipher</em> is my Black Death novel, set in Mainz, Germany, from 1347 to 1350: a young scribe, an iron key pressed into his hands by a dying monk, and a secret order that wants it back. <a href="/the-aethelred-cipher/chapter-1/">Read the first chapter free</a>.'
 ---
 

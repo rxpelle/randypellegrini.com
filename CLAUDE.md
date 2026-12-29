@@ -16,7 +16,7 @@ Author site for Randy Pellegrini's 8-book series *The Architecture of Survival*.
 - Chapter 1 sample pages are GENERATED. Run `python3 -I tools/build_sample_chapter.py b1|b2`; never hand-edit `src/the-*-chapter-1.njk`. The text comes from the canonical book file in `../plague_novel/books.yaml`. Keep samples under 10% of the book (KDP Select rule).
 
 ## Blog posts
-- Frontmatter: `date`, `heading`, `title`, `description`, `number` (sequential, currently 67), `bookTag` ("Book N: Title"), `permalink`, `excerpt`, `prevPost`/`prevTitle`, `nextPost`/`nextTitle`, `ctaText`.
+- Frontmatter: `date`, `heading`, `title`, `description`, `number` (sequential; one more than the latest post), `bookTag` ("Book N: Title"), `permalink`, `excerpt`, `prevPost`/`prevTitle`, `nextPost`/`nextTitle`, `ctaText`.
 - A new post requires updating the previous post's `nextPost`/`nextTitle`.
 - Reading-list posts get: a one-line intro mentioning Randy's book, a `<div class="quick-answer">` box, an FAQ section, and the book placed honestly in the list with a disclosure line.
 - Lists are not cross-posted to Medium. Leave about two weeks between list posts.
